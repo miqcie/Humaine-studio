@@ -3,6 +3,7 @@
 <title>Keep 840 empty acres at Route 288 and Charter Colony open to homes and shops</title>
 <meta name="claude:search" content="A one-page brief on how the PlanMod draft changes mixed-use centers in Chesterfield County's Clover Hill District. It leads with one map of Route 288 and Charter Colony Parkway showing the center land kept, the land where PlanMod reduces density and the empty land inside it, then a short list of the other centers. Also called a comprehensive plan map briefing.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<link rel="stylesheet" href="js/leaflet.css">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0f1217);--ink:light-dark(#10131a,#e8eaf0);--mut:light-dark(#555b66,#a3a9b5);--red:light-dark(#7a0019,#ff6b7a);--line:light-dark(#dde1e7,#2a2f38);--soft:light-dark(#fbefe9,#2a1a16)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -28,6 +29,19 @@ td b{font-weight:600}
 .rl{position:absolute;top:calc(100% + 2px);left:4px;white-space:nowrap;font-size:13px;color:var(--mut)}.brow:last-child{margin-bottom:26px}.reflab{font-size:13px;color:var(--mut);margin-left:calc(15em + 10px)}.reflab span{display:inline-block;padding-left:calc(40% - 3.2em)}
 :root[data-theme=dark] img{filter:brightness(.88)}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) img{filter:brightness(.88)}}
 @media(max-width:600px){.brow{grid-template-columns:1fr}.rl{position:absolute;top:calc(100% + 2px);left:4px;white-space:nowrap;font-size:13px;color:var(--mut)}.brow:last-child{margin-bottom:26px}.reflab{margin-left:0}}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0 6px}.pair figure{margin:0}
+.mh{font-size:20px;font-weight:600;margin:0 0 6px}
+.map{height:440px;border:1px solid var(--line);background:#e8e8e8;font:14px/1.35 'Schibsted Grotesk',Arial,sans-serif}
+#mapH{height:520px}
+.has-maps .still{display:none}.maps{display:none}.has-maps .maps{display:block}.has-maps .pair.maps{display:grid}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin:8px 0 4px;padding:0;list-style:none;font-size:15px}
+.legend li{display:flex;align-items:center;gap:7px;max-width:none}.sw{width:18px;height:14px;display:inline-block;flex:none;border:1px solid transparent}
+.sw.dot{border-radius:50%;width:14px}
+.mbtn{font:inherit;font-size:14px;padding:5px 10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;cursor:pointer;margin-right:6px}
+.chtip{font-size:14px;line-height:1.35;width:250px;white-space:normal;color:#0e1230}.chtip span{color:#555b66}
+.chlab{background:rgba(255,255,255,.88);border:0;box-shadow:none;padding:1px 4px;font-size:12px;font-weight:600;color:#0e1230}.chlab::before{display:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:700px){.pair{grid-template-columns:1fr}.map{height:330px}#mapH{height:420px}}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body><main>
 <p class="mut by">For Supervisor Jessica Schneider · Prepared by Chris McConnell · Dec. 14, 2026 · Board hearing Wed., Dec. 16</p>
 <h1>Keep 840 empty acres at Route 288 and Charter Colony open to homes and shops</h1>
@@ -41,8 +55,22 @@ td b{font-weight:600}
 </div>
 
 <h2>Route 288 at Charter Colony Parkway</h2>
-<a href="map.png"><img src="map.png" alt="Map of Route 288 and Charter Colony Parkway. Dark red shows mixed-use land PlanMod keeps or adds: a block between St. Francis Medical Center and Powhite Parkway, a block south of Route 288 at Woolridge Road, and a small piece west of Woolridge and Old Hundred roads. Pale orange shows about 1,590 acres that are mixed-use today and where PlanMod reduces density, from Woolridge and Old Hundred roads east to Route 288 and south past Genito Road. Solid orange inside it marks about 840 acres that are still empty."></a>
-<p class="mut">Tap the map to open it full size.</p>
+<div class="pair maps" aria-describedby="m1desc">
+<figure><p class="mh">Adopted plan</p><div id="mapA" class="map" role="region" aria-label="Map of the adopted plan"></div></figure>
+<figure><p class="mh">Proposed PlanMod</p><div id="mapB" class="map" role="region" aria-label="Map of PlanMod"></div></figure>
+</div>
+<ul class="legend maps">
+<li><span class="sw" style="background:#002fa7"></span>Regional Mixed-Use</li>
+<li><span class="sw" style="background:#4f74d1"></span>Community Mixed-Use</li>
+<li><span class="sw" style="background:#9db3ea"></span>Neighborhood Mixed-Use</li>
+<li><span class="sw" style="background:#f4cdc4;border-color:#c7301c"></span>Mixed use today; PlanMod lowers density</li>
+<li><span class="sw" style="background:#c7301c"></span>Still empty: about 840 acres</li>
+<li><span class="sw" style="border:0;border-top:2px dashed #0e1230;height:0"></span>Clover Hill District line</li>
+</ul>
+<p class="mut maps">Hover or tap any shape to see what each plan says. Drag or zoom either map and the other follows. <button type="button" class="mbtn" id="mapreset">Back to this corner</button><button type="button" class="mbtn" id="mapwhole">Show all of Clover Hill</button></p>
+<p class="sr" id="m1desc">Map of Route 288 and Charter Colony Parkway. Dark red shows mixed-use land PlanMod keeps or adds: a block between St. Francis Medical Center and Powhite Parkway, a block south of Route 288 at Woolridge Road, and a small piece west of Woolridge and Old Hundred roads. Pale orange shows about 1,590 acres that are mixed-use today and where PlanMod reduces density, from Woolridge and Old Hundred roads east to Route 288 and south past Genito Road. Solid orange inside it marks about 840 acres that are still empty.</p>
+<div class="still"><a href="map.png"><img src="map.png" alt="Map of Route 288 and Charter Colony Parkway. Dark red shows mixed-use land PlanMod keeps or adds: a block between St. Francis Medical Center and Powhite Parkway, a block south of Route 288 at Woolridge Road, and a small piece west of Woolridge and Old Hundred roads. Pale orange shows about 1,590 acres that are mixed-use today and where PlanMod reduces density, from Woolridge and Old Hundred roads east to Route 288 and south past Genito Road. Solid orange inside it marks about 840 acres that are still empty."></a>
+<p class="mut">Tap the map to open it full size.</p></div>
 <ul>
 <li><b>The adopted plan marks about 2,030 acres here as mixed use:</b> 1,840 Regional and 190 Community. The proposed PlanMod keeps about 440 of them and lowers the plan on the other 1,590. <b>Regional Mixed-Use falls from about 1,840 acres to about 290, a cut of about 84%, steeper than the 72% cut in mixed-use center land across Clover Hill.</b></li>
 <li><b>About 40% of the reduced-density land, and about half of its empty land, becomes neighborhoods of up to 8 homes an acre.</b> The rest becomes offices and light industry (the St. Francis Medical Center campus among them), roadside business, and county school land.</li>
@@ -52,14 +80,17 @@ td b{font-weight:600}
 <h2>The county already approves more here</h2>
 <p><b>Mostly, PlanMod's centers line up with the homes the county has already approved. The exception is again this corner, around the Waterford projects.</b></p>
 <div class="tog"><label><input type="checkbox" id="pend"> Show open zoning cases (yellow dots)</label></div>
-<a id="amap" href="approved.png"><img id="aimg" src="approved.png" alt="Map of the Clover Hill District. Blue dots, sized by number of homes, show approved homes not yet built. A hollow ring marks Roseland, 3,761 homes on about 1,400 acres, near Route 288 and Woolridge Road, where PlanMod adds a dark red mixed-use center. Three dots at Waterford, south of Powhite Parkway, hold 696 homes on pale orange land where PlanMod reduces density."></a>
+<div id="mapH" class="map maps" role="region" aria-label="Map of approved homes not yet built in Clover Hill" aria-describedby="m2desc"></div>
+<ul class="legend maps">
+<li><span class="sw" style="background:#002fa7"></span>Mixed-use center PlanMod keeps or adds</li>
+<li><span class="sw" style="background:#f4cdc4;border-color:#c7301c"></span>Mixed use today; PlanMod lowers density</li>
+<li><span class="sw dot" style="background:#0e1230"></span>Approved homes not yet built (bigger dot, more homes)</li>
+<li><span class="sw dot" style="background:#f7b902;border-color:#0e1230;border-width:2px"></span>Open zoning case</li>
+</ul>
+<p class="mut maps">Hover or tap a dot for the project, its homes and its case number.</p>
+<p class="sr" id="m2desc">Map of the Clover Hill District. Blue dots, sized by number of homes, show approved homes not yet built. A hollow ring marks Roseland, 3,761 homes on about 1,400 acres, near Route 288 and Woolridge Road, where PlanMod adds a dark red mixed-use center. Three dots at Waterford, south of Powhite Parkway, hold 696 homes on pale orange land where PlanMod reduces density.</p>
+<div class="still"><a id="amap" href="approved.png"><img id="aimg" src="approved.png" alt="Map of the Clover Hill District. Blue dots, sized by number of homes, show approved homes not yet built. A hollow ring marks Roseland, 3,761 homes on about 1,400 acres, near Route 288 and Woolridge Road, where PlanMod adds a dark red mixed-use center. Three dots at Waterford, south of Powhite Parkway, hold 696 homes on pale orange land where PlanMod reduces density."></a></div>
 <p class="mut" id="pnote" hidden>Yellow dots: 11 zoning cases in Clover Hill not yet decided, per county GIS on Dec. 14. Three sit on land where PlanMod reduces density: <b>The Exchange at Rountrey</b> (25SN1197, about 169 acres, agricultural and commercial to commercial plus urban residential; Planning Commission Dec. 15), <b>Cashion Place</b> (26SN2104, about 7 acres, agricultural to townhomes; Planning Commission Dec. 15) and <b>The Hamlet at Cross Pointe</b> (26SN2189, about 32 acres, to age-restricted homes; pending). Unlabeled dots are small cases such as a restaurant, a cell tower and an accessory dwelling.</p>
-<script>
-document.getElementById('pend').addEventListener('change',e=>{const on=e.target.checked,f=on?'approved-pending.png':'approved.png';
-document.getElementById('aimg').src=f;document.getElementById('amap').href=f;document.getElementById('pnote').hidden=!on;
-document.getElementById('aimg').alt=on?'Same map with yellow dots for 11 open zoning cases. Three sit on land where PlanMod reduces density: The Exchange at Rountrey near Roseland, Cashion Place by Waterford, and The Hamlet at Cross Pointe in the east.':document.getElementById('aimg').dataset.alt0;});
-document.getElementById('aimg').dataset.alt0=document.getElementById('aimg').alt;
-</script>
 <ul>
 <li><b>Clover Hill has about 8,640 approved homes not yet built,</b> in 54 cases. About 3,760 of them come from one 2008 rezoning, Roseland.</li>
 <li><b>Roseland lines up.</b> PlanMod adds about 110 acres of Community Mixed-Use at its edge. Outside Roseland, only about 1,150 approved homes (13%) sit inside a PlanMod center.</li>
@@ -105,6 +136,9 @@ document.getElementById('aimg').dataset.alt0=document.getElementById('aimg').alt
 <li>"Empty" means county parcel records show no building value. Ownership from county parcel records. Some empty land is open space, county school land, or lots in approved subdivisions not yet built.</li>
 <li>Approved homes: the county's approved housing pipeline report (Oct. 12, 2026), placed by case number on the county's zoning, subdivision and site plan layers. Each case is shown at one point; Roseland covers about 1,400 acres. Homes an acre divide approved homes by the case's acreage, so they are approximate.</li>
 <li>Shared places: Eric Klinenberg, WNYC Morning Edition interview, December 2026, and <a href="https://99percentinvisible.org/episode/palaces-for-the-people">Palaces for the People</a> (2018).</li>
-<li>Acres count only land inside the Clover Hill District. Maps: tiles © Esri. Pulled and checked Dec. 14, 2026.</li>
+<li>Acres count only land inside the Clover Hill District. Maps: tiles © Esri; interactive maps built with <a href="https://leafletjs.com">Leaflet</a>. Pulled and checked Dec. 14, 2026.</li>
 </ul>
-</main></body></html>
+</main>
+<script src="js/leaflet.js"></script>
+<script src="js/mapdata.js"></script>
+<script src="js/maps.js"></script></body></html>
