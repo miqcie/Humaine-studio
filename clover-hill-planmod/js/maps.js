@@ -20,6 +20,7 @@ var touch=L.Browser.mobile;
 function mk(id,center,zoom){
  var m=L.map(id,{center:center,zoom:zoom,minZoom:11,maxZoom:17,scrollWheelZoom:false,dragging:!touch,tap:false,zoomSnap:0.5,attributionControl:true});
  m.attributionControl.setPrefix(false);
+ m.getPane('tooltipPane').style.zIndex=900;
  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}',
   {attribution:'Tiles &copy; Esri',maxZoom:17}).addTo(m);
  m.createPane('ref');m.getPane('ref').style.zIndex=640;m.getPane('ref').style.pointerEvents='none';

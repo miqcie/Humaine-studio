@@ -38,8 +38,8 @@ td b{font-weight:600}
 .legend li{display:flex;align-items:center;gap:7px;max-width:none}.sw{width:18px;height:14px;display:inline-block;flex:none;border:1px solid transparent}
 .sw.dot{border-radius:50%;width:14px}
 .mbtn{font:inherit;font-size:14px;padding:5px 10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;cursor:pointer;margin-right:6px}
-.chtip{font-size:14px;line-height:1.35;width:250px;white-space:normal;color:#0e1230}.chtip span{color:#555b66}
-.chlab{background:rgba(255,255,255,.88);border:0;box-shadow:none;padding:1px 4px;font-size:12px;font-weight:600;color:#0e1230}.chlab::before{display:none}
+.chtip{z-index:10;font-size:14px;line-height:1.35;width:250px;white-space:normal;color:#0e1230}.chtip span{color:#555b66}
+.chlab{z-index:1;background:rgba(255,255,255,.88);border:0;box-shadow:none;padding:1px 4px;font-size:12px;font-weight:600;color:#0e1230}.chlab::before{display:none}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media(max-width:700px){.pair{grid-template-columns:1fr}.map{height:330px}#mapH{height:420px}}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body><main>
