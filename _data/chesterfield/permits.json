@@ -1,0 +1,1096 @@
+{
+ "months": [
+  {
+   "month": "2015-01",
+   "single_family": 62,
+   "two_to_four": 7,
+   "five_plus": 10,
+   "total": 79
+  },
+  {
+   "month": "2015-02",
+   "single_family": 73,
+   "two_to_four": 0,
+   "five_plus": 12,
+   "total": 85
+  },
+  {
+   "month": "2015-03",
+   "single_family": 99,
+   "two_to_four": 4,
+   "five_plus": 5,
+   "total": 108
+  },
+  {
+   "month": "2015-04",
+   "single_family": 101,
+   "two_to_four": 12,
+   "five_plus": 0,
+   "total": 113
+  },
+  {
+   "month": "2015-05",
+   "single_family": 87,
+   "two_to_four": 4,
+   "five_plus": 5,
+   "total": 96
+  },
+  {
+   "month": "2015-06",
+   "single_family": 78,
+   "two_to_four": 4,
+   "five_plus": 6,
+   "total": 88
+  },
+  {
+   "month": "2015-07",
+   "single_family": 85,
+   "two_to_four": 6,
+   "five_plus": 65,
+   "total": 156
+  },
+  {
+   "month": "2015-08",
+   "single_family": 94,
+   "two_to_four": 7,
+   "five_plus": 0,
+   "total": 101
+  },
+  {
+   "month": "2015-09",
+   "single_family": 94,
+   "two_to_four": 8,
+   "five_plus": 141,
+   "total": 243
+  },
+  {
+   "month": "2015-10",
+   "single_family": 79,
+   "two_to_four": 4,
+   "five_plus": 0,
+   "total": 83
+  },
+  {
+   "month": "2015-11",
+   "single_family": 90,
+   "two_to_four": 7,
+   "five_plus": 0,
+   "total": 97
+  },
+  {
+   "month": "2015-12",
+   "single_family": 82,
+   "two_to_four": 12,
+   "five_plus": 94,
+   "total": 188
+  },
+  {
+   "month": "2016-01",
+   "single_family": 68,
+   "two_to_four": 0,
+   "five_plus": 0,
+   "total": 68
+  },
+  {
+   "month": "2016-02",
+   "single_family": 108,
+   "two_to_four": 6,
+   "five_plus": 6,
+   "total": 120
+  },
+  {
+   "month": "2016-03",
+   "single_family": 122,
+   "two_to_four": 7,
+   "five_plus": 37,
+   "total": 166
+  },
+  {
+   "month": "2016-04",
+   "single_family": 140,
+   "two_to_four": 4,
+   "five_plus": 0,
+   "total": 144
+  },
+  {
+   "month": "2016-05",
+   "single_family": 117,
+   "two_to_four": 12,
+   "five_plus": 14,
+   "total": 143
+  },
+  {
+   "month": "2016-06",
+   "single_family": 116,
+   "two_to_four": 8,
+   "five_plus": 16,
+   "total": 140
+  },
+  {
+   "month": "2016-07",
+   "single_family": 111,
+   "two_to_four": 16,
+   "five_plus": 0,
+   "total": 127
+  },
+  {
+   "month": "2016-08",
+   "single_family": 139,
+   "two_to_four": 8,
+   "five_plus": 166,
+   "total": 313
+  },
+  {
+   "month": "2016-09",
+   "single_family": 103,
+   "two_to_four": 12,
+   "five_plus": 6,
+   "total": 121
+  },
+  {
+   "month": "2016-10",
+   "single_family": 107,
+   "two_to_four": 4,
+   "five_plus": 5,
+   "total": 116
+  },
+  {
+   "month": "2016-11",
+   "single_family": 101,
+   "two_to_four": 16,
+   "five_plus": 19,
+   "total": 136
+  },
+  {
+   "month": "2016-12",
+   "single_family": 98,
+   "two_to_four": 10,
+   "five_plus": 11,
+   "total": 119
+  },
+  {
+   "month": "2017-01",
+   "single_family": 105,
+   "two_to_four": 21,
+   "five_plus": 7,
+   "total": 133
+  },
+  {
+   "month": "2017-02",
+   "single_family": 109,
+   "two_to_four": 7,
+   "five_plus": 5,
+   "total": 121
+  },
+  {
+   "month": "2017-03",
+   "single_family": 146,
+   "two_to_four": 22,
+   "five_plus": 144,
+   "total": 312
+  },
+  {
+   "month": "2017-04",
+   "single_family": 120,
+   "two_to_four": 15,
+   "five_plus": 21,
+   "total": 156
+  },
+  {
+   "month": "2017-05",
+   "single_family": 133,
+   "two_to_four": 8,
+   "five_plus": 0,
+   "total": 141
+  },
+  {
+   "month": "2017-06",
+   "single_family": 141,
+   "two_to_four": 8,
+   "five_plus": 18,
+   "total": 167
+  },
+  {
+   "month": "2017-07",
+   "single_family": 122,
+   "two_to_four": 8,
+   "five_plus": 8,
+   "total": 138
+  },
+  {
+   "month": "2017-08",
+   "single_family": 135,
+   "two_to_four": 30,
+   "five_plus": 200,
+   "total": 365
+  },
+  {
+   "month": "2017-09",
+   "single_family": 116,
+   "two_to_four": 17,
+   "five_plus": 243,
+   "total": 376
+  },
+  {
+   "month": "2017-10",
+   "single_family": 108,
+   "two_to_four": 25,
+   "five_plus": 0,
+   "total": 133
+  },
+  {
+   "month": "2017-11",
+   "single_family": 89,
+   "two_to_four": 4,
+   "five_plus": 0,
+   "total": 93
+  },
+  {
+   "month": "2017-12",
+   "single_family": 89,
+   "two_to_four": 4,
+   "five_plus": 0,
+   "total": 93
+  },
+  {
+   "month": "2018-01",
+   "single_family": 97,
+   "two_to_four": 7,
+   "five_plus": 0,
+   "total": 104
+  },
+  {
+   "month": "2018-02",
+   "single_family": 104,
+   "two_to_four": 8,
+   "five_plus": 14,
+   "total": 126
+  },
+  {
+   "month": "2018-03",
+   "single_family": 132,
+   "two_to_four": 11,
+   "five_plus": 23,
+   "total": 166
+  },
+  {
+   "month": "2018-04",
+   "single_family": 129,
+   "two_to_four": 14,
+   "five_plus": 0,
+   "total": 143
+  },
+  {
+   "month": "2018-05",
+   "single_family": 173,
+   "two_to_four": 16,
+   "five_plus": 5,
+   "total": 194
+  },
+  {
+   "month": "2018-06",
+   "single_family": 165,
+   "two_to_four": 4,
+   "five_plus": 29,
+   "total": 198
+  },
+  {
+   "month": "2018-07",
+   "single_family": 150,
+   "two_to_four": 12,
+   "five_plus": 0,
+   "total": 162
+  },
+  {
+   "month": "2018-08",
+   "single_family": 165,
+   "two_to_four": 16,
+   "five_plus": 0,
+   "total": 181
+  },
+  {
+   "month": "2018-09",
+   "single_family": 92,
+   "two_to_four": 10,
+   "five_plus": 491,
+   "total": 593
+  },
+  {
+   "month": "2018-10",
+   "single_family": 128,
+   "two_to_four": 4,
+   "five_plus": 12,
+   "total": 144
+  },
+  {
+   "month": "2018-11",
+   "single_family": 97,
+   "two_to_four": 21,
+   "five_plus": 11,
+   "total": 129
+  },
+  {
+   "month": "2018-12",
+   "single_family": 103,
+   "two_to_four": 4,
+   "five_plus": 13,
+   "total": 120
+  },
+  {
+   "month": "2019-01",
+   "single_family": 129,
+   "two_to_four": 20,
+   "five_plus": 204,
+   "total": 353
+  },
+  {
+   "month": "2019-02",
+   "single_family": 113,
+   "two_to_four": 15,
+   "five_plus": 18,
+   "total": 146
+  },
+  {
+   "month": "2019-03",
+   "single_family": 124,
+   "two_to_four": 8,
+   "five_plus": 22,
+   "total": 154
+  },
+  {
+   "month": "2019-04",
+   "single_family": 133,
+   "two_to_four": 16,
+   "five_plus": 21,
+   "total": 170
+  },
+  {
+   "month": "2019-05",
+   "single_family": 156,
+   "two_to_four": 16,
+   "five_plus": 12,
+   "total": 184
+  },
+  {
+   "month": "2019-06",
+   "single_family": 140,
+   "two_to_four": 16,
+   "five_plus": 308,
+   "total": 464
+  },
+  {
+   "month": "2019-07",
+   "single_family": 170,
+   "two_to_four": 16,
+   "five_plus": 229,
+   "total": 415
+  },
+  {
+   "month": "2019-08",
+   "single_family": 128,
+   "two_to_four": 12,
+   "five_plus": 536,
+   "total": 676
+  },
+  {
+   "month": "2019-09",
+   "single_family": 108,
+   "two_to_four": 16,
+   "five_plus": 15,
+   "total": 139
+  },
+  {
+   "month": "2019-10",
+   "single_family": 141,
+   "two_to_four": 4,
+   "five_plus": 12,
+   "total": 157
+  },
+  {
+   "month": "2019-11",
+   "single_family": 105,
+   "two_to_four": 23,
+   "five_plus": 16,
+   "total": 144
+  },
+  {
+   "month": "2019-12",
+   "single_family": 110,
+   "two_to_four": 17,
+   "five_plus": 18,
+   "total": 145
+  },
+  {
+   "month": "2020-01",
+   "single_family": 131,
+   "two_to_four": 35,
+   "five_plus": 18,
+   "total": 184
+  },
+  {
+   "month": "2020-02",
+   "single_family": 152,
+   "two_to_four": 9,
+   "five_plus": 210,
+   "total": 371
+  },
+  {
+   "month": "2020-03",
+   "single_family": 151,
+   "two_to_four": 27,
+   "five_plus": 32,
+   "total": 210
+  },
+  {
+   "month": "2020-04",
+   "single_family": 168,
+   "two_to_four": 29,
+   "five_plus": 0,
+   "total": 197
+  },
+  {
+   "month": "2020-05",
+   "single_family": 137,
+   "two_to_four": 33,
+   "five_plus": 12,
+   "total": 182
+  },
+  {
+   "month": "2020-06",
+   "single_family": 137,
+   "two_to_four": 48,
+   "five_plus": 236,
+   "total": 421
+  },
+  {
+   "month": "2020-07",
+   "single_family": 143,
+   "two_to_four": 29,
+   "five_plus": 324,
+   "total": 496
+  },
+  {
+   "month": "2020-08",
+   "single_family": 166,
+   "two_to_four": 31,
+   "five_plus": 22,
+   "total": 219
+  },
+  {
+   "month": "2020-09",
+   "single_family": 178,
+   "two_to_four": 27,
+   "five_plus": 28,
+   "total": 233
+  },
+  {
+   "month": "2020-10",
+   "single_family": 255,
+   "two_to_four": 0,
+   "five_plus": 20,
+   "total": 275
+  },
+  {
+   "month": "2020-11",
+   "single_family": 242,
+   "two_to_four": 0,
+   "five_plus": 0,
+   "total": 242
+  },
+  {
+   "month": "2020-12",
+   "single_family": 251,
+   "two_to_four": 0,
+   "five_plus": 0,
+   "total": 251
+  },
+  {
+   "month": "2021-01",
+   "single_family": 157,
+   "two_to_four": 42,
+   "five_plus": 23,
+   "total": 222
+  },
+  {
+   "month": "2021-02",
+   "single_family": 184,
+   "two_to_four": 0,
+   "five_plus": 12,
+   "total": 196
+  },
+  {
+   "month": "2021-03",
+   "single_family": 206,
+   "two_to_four": 0,
+   "five_plus": 595,
+   "total": 801
+  },
+  {
+   "month": "2021-04",
+   "single_family": 272,
+   "two_to_four": 0,
+   "five_plus": 59,
+   "total": 331
+  },
+  {
+   "month": "2021-05",
+   "single_family": 303,
+   "two_to_four": 0,
+   "five_plus": 24,
+   "total": 327
+  },
+  {
+   "month": "2021-06",
+   "single_family": 226,
+   "two_to_four": 0,
+   "five_plus": 72,
+   "total": 298
+  },
+  {
+   "month": "2021-07",
+   "single_family": 147,
+   "two_to_four": 0,
+   "five_plus": 0,
+   "total": 147
+  },
+  {
+   "month": "2021-08",
+   "single_family": 157,
+   "two_to_four": 0,
+   "five_plus": 123,
+   "total": 280
+  },
+  {
+   "month": "2021-09",
+   "single_family": 167,
+   "two_to_four": 0,
+   "five_plus": 94,
+   "total": 261
+  },
+  {
+   "month": "2021-10",
+   "single_family": 221,
+   "two_to_four": 0,
+   "five_plus": 0,
+   "total": 221
+  },
+  {
+   "month": "2021-11",
+   "single_family": 138,
+   "two_to_four": 0,
+   "five_plus": 502,
+   "total": 640
+  },
+  {
+   "month": "2021-12",
+   "single_family": 114,
+   "two_to_four": 0,
+   "five_plus": 0,
+   "total": 114
+  },
+  {
+   "month": "2022-01",
+   "single_family": 153,
+   "two_to_four": 0,
+   "five_plus": 0,
+   "total": 153
+  },
+  {
+   "month": "2022-02",
+   "single_family": 127,
+   "two_to_four": 2,
+   "five_plus": 27,
+   "total": 156
+  },
+  {
+   "month": "2022-03",
+   "single_family": 148,
+   "two_to_four": 0,
+   "five_plus": 452,
+   "total": 600
+  },
+  {
+   "month": "2022-04",
+   "single_family": 147,
+   "two_to_four": 0,
+   "five_plus": 48,
+   "total": 195
+  },
+  {
+   "month": "2022-05",
+   "single_family": 184,
+   "two_to_four": 0,
+   "five_plus": 12,
+   "total": 196
+  },
+  {
+   "month": "2022-06",
+   "single_family": 175,
+   "two_to_four": 0,
+   "five_plus": 0,
+   "total": 175
+  },
+  {
+   "month": "2022-07",
+   "single_family": 171,
+   "two_to_four": 0,
+   "five_plus": 160,
+   "total": 331
+  },
+  {
+   "month": "2022-08",
+   "single_family": 137,
+   "two_to_four": 0,
+   "five_plus": 129,
+   "total": 266
+  },
+  {
+   "month": "2022-09",
+   "single_family": 124,
+   "two_to_four": 0,
+   "five_plus": 18,
+   "total": 142
+  },
+  {
+   "month": "2022-10",
+   "single_family": 63,
+   "two_to_four": 0,
+   "five_plus": 282,
+   "total": 345
+  },
+  {
+   "month": "2022-11",
+   "single_family": 82,
+   "two_to_four": 6,
+   "five_plus": 429,
+   "total": 517
+  },
+  {
+   "month": "2022-12",
+   "single_family": 80,
+   "two_to_four": 0,
+   "five_plus": 298,
+   "total": 378
+  },
+  {
+   "month": "2023-01",
+   "single_family": 112,
+   "two_to_four": 4,
+   "five_plus": 343,
+   "total": 459
+  },
+  {
+   "month": "2023-02",
+   "single_family": 77,
+   "two_to_four": 0,
+   "five_plus": 0,
+   "total": 77
+  },
+  {
+   "month": "2023-03",
+   "single_family": 164,
+   "two_to_four": 0,
+   "five_plus": 12,
+   "total": 176
+  },
+  {
+   "month": "2023-04",
+   "single_family": 114,
+   "two_to_four": 0,
+   "five_plus": 30,
+   "total": 144
+  },
+  {
+   "month": "2023-05",
+   "single_family": 188,
+   "two_to_four": 0,
+   "five_plus": 474,
+   "total": 662
+  },
+  {
+   "month": "2023-06",
+   "single_family": 177,
+   "two_to_four": 0,
+   "five_plus": 24,
+   "total": 201
+  },
+  {
+   "month": "2023-07",
+   "single_family": 123,
+   "two_to_four": 0,
+   "five_plus": 19,
+   "total": 142
+  },
+  {
+   "month": "2023-08",
+   "single_family": 138,
+   "two_to_four": 0,
+   "five_plus": 134,
+   "total": 272
+  },
+  {
+   "month": "2023-09",
+   "single_family": 157,
+   "two_to_four": 0,
+   "five_plus": 208,
+   "total": 365
+  },
+  {
+   "month": "2023-10",
+   "single_family": 139,
+   "two_to_four": 0,
+   "five_plus": 63,
+   "total": 202
+  },
+  {
+   "month": "2023-11",
+   "single_family": 174,
+   "two_to_four": 0,
+   "five_plus": 0,
+   "total": 174
+  },
+  {
+   "month": "2023-12",
+   "single_family": 171,
+   "two_to_four": 0,
+   "five_plus": 149,
+   "total": 320
+  },
+  {
+   "month": "2024-01",
+   "single_family": 150,
+   "two_to_four": 0,
+   "five_plus": 28,
+   "total": 178
+  },
+  {
+   "month": "2024-02",
+   "single_family": 150,
+   "two_to_four": 0,
+   "five_plus": 19,
+   "total": 169
+  },
+  {
+   "month": "2024-03",
+   "single_family": 132,
+   "two_to_four": 0,
+   "five_plus": 211,
+   "total": 343
+  },
+  {
+   "month": "2024-04",
+   "single_family": 198,
+   "two_to_four": 0,
+   "five_plus": 0,
+   "total": 198
+  },
+  {
+   "month": "2024-05",
+   "single_family": 150,
+   "two_to_four": 0,
+   "five_plus": 18,
+   "total": 168
+  },
+  {
+   "month": "2024-06",
+   "single_family": 195,
+   "two_to_four": 0,
+   "five_plus": 12,
+   "total": 207
+  },
+  {
+   "month": "2024-07",
+   "single_family": 171,
+   "two_to_four": 0,
+   "five_plus": 23,
+   "total": 194
+  },
+  {
+   "month": "2024-08",
+   "single_family": 133,
+   "two_to_four": 0,
+   "five_plus": 0,
+   "total": 133
+  },
+  {
+   "month": "2024-09",
+   "single_family": 117,
+   "two_to_four": 0,
+   "five_plus": 34,
+   "total": 151
+  },
+  {
+   "month": "2024-10",
+   "single_family": 117,
+   "two_to_four": 0,
+   "five_plus": 48,
+   "total": 165
+  },
+  {
+   "month": "2024-11",
+   "single_family": 191,
+   "two_to_four": 0,
+   "five_plus": 57,
+   "total": 248
+  },
+  {
+   "month": "2024-12",
+   "single_family": 141,
+   "two_to_four": 0,
+   "five_plus": 12,
+   "total": 153
+  },
+  {
+   "month": "2025-01",
+   "single_family": 261,
+   "two_to_four": 0,
+   "five_plus": 0,
+   "total": 261
+  },
+  {
+   "month": "2025-02",
+   "single_family": 135,
+   "two_to_four": 0,
+   "five_plus": 16,
+   "total": 151
+  },
+  {
+   "month": "2025-03",
+   "single_family": 126,
+   "two_to_four": 0,
+   "five_plus": 14,
+   "total": 140
+  },
+  {
+   "month": "2025-04",
+   "single_family": 114,
+   "two_to_four": 0,
+   "five_plus": 71,
+   "total": 185
+  },
+  {
+   "month": "2025-05",
+   "single_family": 141,
+   "two_to_four": 0,
+   "five_plus": 243,
+   "total": 384
+  },
+  {
+   "month": "2025-06",
+   "single_family": 149,
+   "two_to_four": 0,
+   "five_plus": 131,
+   "total": 280
+  },
+  {
+   "month": "2025-07",
+   "single_family": 136,
+   "two_to_four": 0,
+   "five_plus": 24,
+   "total": 160
+  },
+  {
+   "month": "2025-08",
+   "single_family": 130,
+   "two_to_four": 0,
+   "five_plus": 0,
+   "total": 130
+  },
+  {
+   "month": "2025-09",
+   "single_family": 122,
+   "two_to_four": 0,
+   "five_plus": 29,
+   "total": 151
+  },
+  {
+   "month": "2025-10",
+   "single_family": 105,
+   "two_to_four": 0,
+   "five_plus": 18,
+   "total": 123
+  },
+  {
+   "month": "2025-11",
+   "single_family": 97,
+   "two_to_four": 0,
+   "five_plus": 0,
+   "total": 97
+  },
+  {
+   "month": "2025-12",
+   "single_family": 60,
+   "two_to_four": 0,
+   "five_plus": 72,
+   "total": 132
+  },
+  {
+   "month": "2026-01",
+   "single_family": 106,
+   "two_to_four": 0,
+   "five_plus": 44,
+   "total": 150
+  },
+  {
+   "month": "2026-02",
+   "single_family": 87,
+   "two_to_four": 0,
+   "five_plus": 20,
+   "total": 107
+  },
+  {
+   "month": "2026-03",
+   "single_family": 129,
+   "two_to_four": 0,
+   "five_plus": 214,
+   "total": 343
+  },
+  {
+   "month": "2026-04",
+   "single_family": 82,
+   "two_to_four": 0,
+   "five_plus": 462,
+   "total": 544
+  },
+  {
+   "month": "2026-05",
+   "single_family": 149,
+   "two_to_four": 0,
+   "five_plus": 402,
+   "total": 551
+  },
+  {
+   "month": "2026-06",
+   "single_family": 162,
+   "two_to_four": 0,
+   "five_plus": 46,
+   "total": 208
+  },
+  {
+   "month": "2026-07",
+   "single_family": 125,
+   "two_to_four": 0,
+   "five_plus": 12,
+   "total": 137
+  },
+  {
+   "month": "2026-08",
+   "single_family": 86,
+   "two_to_four": 0,
+   "five_plus": 515,
+   "total": 601
+  },
+  {
+   "month": "2026-09",
+   "single_family": 89,
+   "two_to_four": 0,
+   "five_plus": 42,
+   "total": 131
+  },
+  {
+   "month": "2026-10",
+   "single_family": 97,
+   "two_to_four": 0,
+   "five_plus": 32,
+   "total": 129
+  }
+ ],
+ "years": [
+  {
+   "year": 2015,
+   "single_family": 1024,
+   "two_to_four": 75,
+   "five_plus": 338,
+   "total": 1437,
+   "months": 12
+  },
+  {
+   "year": 2016,
+   "single_family": 1330,
+   "two_to_four": 103,
+   "five_plus": 280,
+   "total": 1713,
+   "months": 12
+  },
+  {
+   "year": 2017,
+   "single_family": 1413,
+   "two_to_four": 169,
+   "five_plus": 646,
+   "total": 2228,
+   "months": 12
+  },
+  {
+   "year": 2018,
+   "single_family": 1535,
+   "two_to_four": 127,
+   "five_plus": 598,
+   "total": 2260,
+   "months": 12
+  },
+  {
+   "year": 2019,
+   "single_family": 1557,
+   "two_to_four": 179,
+   "five_plus": 1411,
+   "total": 3147,
+   "months": 12
+  },
+  {
+   "year": 2020,
+   "single_family": 2111,
+   "two_to_four": 268,
+   "five_plus": 902,
+   "total": 3281,
+   "months": 12
+  },
+  {
+   "year": 2021,
+   "single_family": 2292,
+   "two_to_four": 42,
+   "five_plus": 1504,
+   "total": 3838,
+   "months": 12
+  },
+  {
+   "year": 2022,
+   "single_family": 1591,
+   "two_to_four": 8,
+   "five_plus": 1855,
+   "total": 3454,
+   "months": 12
+  },
+  {
+   "year": 2023,
+   "single_family": 1734,
+   "two_to_four": 4,
+   "five_plus": 1456,
+   "total": 3194,
+   "months": 12
+  },
+  {
+   "year": 2024,
+   "single_family": 1845,
+   "two_to_four": 0,
+   "five_plus": 462,
+   "total": 2307,
+   "months": 12
+  },
+  {
+   "year": 2025,
+   "single_family": 1576,
+   "two_to_four": 0,
+   "five_plus": 618,
+   "total": 2194,
+   "months": 12
+  },
+  {
+   "year": 2026,
+   "single_family": 1112,
+   "two_to_four": 0,
+   "five_plus": 1789,
+   "total": 2901,
+   "months": 10
+  }
+ ]
+}

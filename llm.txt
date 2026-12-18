@@ -22,6 +22,7 @@ Humaine Studio is the personal website and learning portfolio of Chris McConnell
 - **/posthog-cover-letter/** - Technical Account Executive/Manager cover letter for PostHog
 - **/privacy/** - Privacy policy (PostHog analytics, Apollo.io visitor intelligence)
 - **/weeks-of-life/** - Interactive life weeks visualization tool
+- **/chesterfield/homes/** - Chesterfield County, Virginia housing data (building permits, county plan approvals, household size), refreshed every Monday by a GitHub Actions job from public Census and county data
 
 ### Blog Posts (13 published)
 Located at `/posts/YYYY/MM/DD/post-title/`:
@@ -231,7 +232,7 @@ This site represents an active learning journey. The author is open to:
 
 ---
 
-**Last Updated**: 2026-11-18 (via Claude Code)
+**Last Updated**: 2026-12-18 (via Claude Code)
 
 **Site Purpose**: Portfolio, learning documentation, career showcase, and educational resource for career changers exploring AI, automation, and web development.
 

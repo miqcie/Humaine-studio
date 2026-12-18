@@ -1,0 +1,45 @@
+name: Refresh Chesterfield housing data
+
+# Weekly pull of public housing data for /chesterfield/homes/.
+# Census building permits (monthly), county plan approvals (GIS), Census ACS (yearly).
+# No secrets needed: every source is a public file or public map service.
+on:
+  schedule:
+    - cron: "0 12 * * 1"   # Mondays 12:00 UTC (7 or 8 AM in Virginia)
+  workflow_dispatch:
+
+permissions:
+  contents: write   # commit the refreshed _data/chesterfield/ files
+  actions: write    # start the Pages deploy (pushes by GITHUB_TOKEN do not trigger it)
+
+concurrency:
+  group: chesterfield-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pull and check the data
+        run: python3 scripts/chesterfield-data/refresh.py
+      - name: Commit if anything changed
+        id: commit
+        run: |
+          if git diff --quiet -- _data/chesterfield; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _data/chesterfield
+          git commit -m "Data: refresh Chesterfield housing numbers ($(date -u +%F))"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Deploy the site
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run jekyll.yml --ref main
