@@ -1,0 +1,304 @@
+{
+ "rows": [
+  {
+   "year": 2010,
+   "geography": "Chesterfield County",
+   "households": 112213.0,
+   "households_moe": 1951.0,
+   "pph": 2.78,
+   "pph_moe": 0.04,
+   "young_adults_at_home": null,
+   "young_adults_at_home_moe": null
+  },
+  {
+   "year": 2011,
+   "geography": "Chesterfield County",
+   "households": 110729.0,
+   "households_moe": 2159.0,
+   "pph": 2.86,
+   "pph_moe": 0.06,
+   "young_adults_at_home": null,
+   "young_adults_at_home_moe": null
+  },
+  {
+   "year": 2012,
+   "geography": "Chesterfield County",
+   "households": 115148.0,
+   "households_moe": 1907.0,
+   "pph": 2.77,
+   "pph_moe": 0.05,
+   "young_adults_at_home": null,
+   "young_adults_at_home_moe": null
+  },
+  {
+   "year": 2013,
+   "geography": "Chesterfield County",
+   "households": 115675.0,
+   "households_moe": 1984.0,
+   "pph": 2.8,
+   "pph_moe": 0.05,
+   "young_adults_at_home": null,
+   "young_adults_at_home_moe": null
+  },
+  {
+   "year": 2014,
+   "geography": "Chesterfield County",
+   "households": 119732.0,
+   "households_moe": 1996.0,
+   "pph": 2.75,
+   "pph_moe": 0.05,
+   "young_adults_at_home": null,
+   "young_adults_at_home_moe": null
+  },
+  {
+   "year": 2015,
+   "geography": "Chesterfield County",
+   "households": 121529.0,
+   "households_moe": 1593.0,
+   "pph": 2.73,
+   "pph_moe": 0.04,
+   "young_adults_at_home": 0.4424,
+   "young_adults_at_home_moe": 0.035
+  },
+  {
+   "year": 2016,
+   "geography": "Chesterfield County",
+   "households": 122221.0,
+   "households_moe": 1773.0,
+   "pph": 2.74,
+   "pph_moe": 0.04,
+   "young_adults_at_home": 0.4341,
+   "young_adults_at_home_moe": 0.0446
+  },
+  {
+   "year": 2017,
+   "geography": "Chesterfield County",
+   "households": 124142.0,
+   "households_moe": 1508.0,
+   "pph": 2.74,
+   "pph_moe": 0.03,
+   "young_adults_at_home": 0.4116,
+   "young_adults_at_home_moe": 0.0326
+  },
+  {
+   "year": 2018,
+   "geography": "Chesterfield County",
+   "households": 126748.0,
+   "households_moe": 1556.0,
+   "pph": 2.72,
+   "pph_moe": 0.04,
+   "young_adults_at_home": 0.4389,
+   "young_adults_at_home_moe": 0.0362
+  },
+  {
+   "year": 2019,
+   "geography": "Chesterfield County",
+   "households": 128920.0,
+   "households_moe": 1764.0,
+   "pph": 2.71,
+   "pph_moe": 0.03,
+   "young_adults_at_home": 0.3937,
+   "young_adults_at_home_moe": 0.0333
+  },
+  {
+   "year": 2021,
+   "geography": "Chesterfield County",
+   "households": 136070.0,
+   "households_moe": 1641.0,
+   "pph": 2.7,
+   "pph_moe": 0.03,
+   "young_adults_at_home": 0.434,
+   "young_adults_at_home_moe": 0.034
+  },
+  {
+   "year": 2022,
+   "geography": "Chesterfield County",
+   "households": 140498.0,
+   "households_moe": 1502.0,
+   "pph": 2.65,
+   "pph_moe": 0.03,
+   "young_adults_at_home": 0.4013,
+   "young_adults_at_home_moe": 0.0388
+  },
+  {
+   "year": 2023,
+   "geography": "Chesterfield County",
+   "households": 143255.0,
+   "households_moe": 1796.0,
+   "pph": 2.65,
+   "pph_moe": 0.03,
+   "young_adults_at_home": 0.3817,
+   "young_adults_at_home_moe": 0.0427
+  },
+  {
+   "year": 2024,
+   "geography": "Chesterfield County",
+   "households": 147465.0,
+   "households_moe": 1628.0,
+   "pph": 2.61,
+   "pph_moe": 0.03,
+   "young_adults_at_home": 0.3435,
+   "young_adults_at_home_moe": 0.032
+  },
+  {
+   "year": 2025,
+   "geography": "Chesterfield County",
+   "households": 149437.0,
+   "households_moe": 1863.0,
+   "pph": 2.62,
+   "pph_moe": 0.03,
+   "young_adults_at_home": 0.4397,
+   "young_adults_at_home_moe": 0.0407
+  },
+  {
+   "year": 2010,
+   "geography": "Virginia",
+   "households": 2992732.0,
+   "households_moe": 14604.0,
+   "pph": 2.6,
+   "pph_moe": 0.01,
+   "young_adults_at_home": null,
+   "young_adults_at_home_moe": null
+  },
+  {
+   "year": 2011,
+   "geography": "Virginia",
+   "households": 2990650.0,
+   "households_moe": 13887.0,
+   "pph": 2.63,
+   "pph_moe": 0.02,
+   "young_adults_at_home": null,
+   "young_adults_at_home_moe": null
+  },
+  {
+   "year": 2012,
+   "geography": "Virginia",
+   "households": 3038967.0,
+   "households_moe": 13344.0,
+   "pph": 2.61,
+   "pph_moe": 0.01,
+   "young_adults_at_home": null,
+   "young_adults_at_home_moe": null
+  },
+  {
+   "year": 2013,
+   "geography": "Virginia",
+   "households": 3055863.0,
+   "households_moe": 11608.0,
+   "pph": 2.62,
+   "pph_moe": 0.01,
+   "young_adults_at_home": null,
+   "young_adults_at_home_moe": null
+  },
+  {
+   "year": 2014,
+   "geography": "Virginia",
+   "households": 3083820.0,
+   "households_moe": 12955.0,
+   "pph": 2.62,
+   "pph_moe": 0.01,
+   "young_adults_at_home": null,
+   "young_adults_at_home_moe": null
+  },
+  {
+   "year": 2015,
+   "geography": "Virginia",
+   "households": 3106895.0,
+   "households_moe": 11857.0,
+   "pph": 2.62,
+   "pph_moe": 0.01,
+   "young_adults_at_home": 0.3231,
+   "young_adults_at_home_moe": 0.007
+  },
+  {
+   "year": 2016,
+   "geography": "Virginia",
+   "households": 3120692.0,
+   "households_moe": 13161.0,
+   "pph": 2.62,
+   "pph_moe": 0.02,
+   "young_adults_at_home": 0.3298,
+   "young_adults_at_home_moe": 0.0068
+  },
+  {
+   "year": 2017,
+   "geography": "Virginia",
+   "households": 3120880.0,
+   "households_moe": 13665.0,
+   "pph": 2.64,
+   "pph_moe": 0.03,
+   "young_adults_at_home": 0.3252,
+   "young_adults_at_home_moe": 0.0053
+  },
+  {
+   "year": 2018,
+   "geography": "Virginia",
+   "households": 3175524.0,
+   "households_moe": 13138.0,
+   "pph": 2.61,
+   "pph_moe": 0.03,
+   "young_adults_at_home": 0.3196,
+   "young_adults_at_home_moe": 0.0065
+  },
+  {
+   "year": 2019,
+   "geography": "Virginia",
+   "households": 3191847.0,
+   "households_moe": 12998.0,
+   "pph": 2.6,
+   "pph_moe": 0.02,
+   "young_adults_at_home": 0.3246,
+   "young_adults_at_home_moe": 0.0074
+  },
+  {
+   "year": 2021,
+   "geography": "Virginia",
+   "households": 3331461.0,
+   "households_moe": 10153.0,
+   "pph": 2.52,
+   "pph_moe": 0.01,
+   "young_adults_at_home": 0.3226,
+   "young_adults_at_home_moe": 0.0068
+  },
+  {
+   "year": 2022,
+   "geography": "Virginia",
+   "households": 3380607.0,
+   "households_moe": 12353.0,
+   "pph": 2.5,
+   "pph_moe": 0.01,
+   "young_adults_at_home": 0.3187,
+   "young_adults_at_home_moe": 0.0075
+  },
+  {
+   "year": 2023,
+   "geography": "Virginia",
+   "households": 3402670.0,
+   "households_moe": 10363.0,
+   "pph": 2.49,
+   "pph_moe": 0.01,
+   "young_adults_at_home": 0.3188,
+   "young_adults_at_home_moe": 0.0061
+  },
+  {
+   "year": 2024,
+   "geography": "Virginia",
+   "households": 3449307.0,
+   "households_moe": 12826.0,
+   "pph": 2.49,
+   "pph_moe": 0.01,
+   "young_adults_at_home": 0.3201,
+   "young_adults_at_home_moe": 0.0072
+  },
+  {
+   "year": 2025,
+   "geography": "Virginia",
+   "households": 3480219.0,
+   "households_moe": 10199.0,
+   "pph": 2.48,
+   "pph_moe": 0.01,
+   "young_adults_at_home": 0.3361,
+   "young_adults_at_home_moe": 0.0077
+  }
+ ]
+}

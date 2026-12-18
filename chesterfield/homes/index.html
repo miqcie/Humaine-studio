@@ -1,0 +1,135 @@
+---
+layout: default
+title: "Chesterfield homes: permits, plan approvals and household size, updated weekly"
+permalink: /chesterfield/homes/
+description: "How many homes Chesterfield County, Virginia permits each month, how many home plans the county approves, and how household size is changing. Pulled from public Census and county data every Monday."
+custom_css: |
+  .cd{max-width:960px;margin:0 auto;padding:var(--space-8,32px) var(--space-4,16px) 64px}
+  .cd h1{font-family:var(--font-serif);font-weight:500;font-size:clamp(30px,4.4vw,44px);line-height:1.08;margin:0 0 14px}
+  .cd h2{font-family:var(--font-serif);font-weight:500;font-size:26px;line-height:1.2;margin:48px 0 8px}
+  .cd p,.cd li{max-width:68ch}
+  .cd-kicker,.cd-stamp,.cd-note,.cd th,.cd-legend{font-family:var(--font-mono);font-size:13px;color:var(--mute)}
+  .cd-lead{font-size:21px;line-height:1.4;border-left:4px solid var(--klein);padding:6px 0 6px 16px;margin:18px 0}
+  .cd-figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:16px;margin:24px 0;padding:0;list-style:none}
+  .cd-figs li{border-top:1px solid var(--rule);padding-top:10px}
+  .cd-figs b{display:block;font-family:var(--font-serif);font-weight:500;font-size:40px;line-height:1;color:var(--klein)}
+  .cd-log{list-style:none;padding:0;margin:12px 0}
+  .cd-log li{border-top:1px solid var(--rule);padding:10px 0}
+  .cd-log time{font-family:var(--font-mono);font-size:13px;color:var(--mute);display:block}
+  .cd-bars{margin:16px 0 6px}
+  .cd-row{display:grid;grid-template-columns:4.5em minmax(0,1fr) 5em;gap:10px;align-items:center;margin:5px 0;font-size:15px}
+  .cd-row .n{text-align:right;font-variant-numeric:tabular-nums}
+  .cd-track{display:flex;height:20px;background:var(--sunken)}
+  .cd-a{background:var(--klein)}.cd-b{background:var(--chrome)}.cd-c{background:var(--vermilion)}
+  .cd-legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin:8px 0;padding:0;list-style:none}
+  .cd-legend li{display:flex;align-items:center;gap:6px}
+  .cd-sw{width:14px;height:14px;display:inline-block}
+  .cd table{border-collapse:collapse;width:100%;font-size:16px;margin:12px 0}
+  .cd th,.cd td{border-bottom:1px solid var(--rule);padding:8px;text-align:left;vertical-align:top}
+  .cd td.num,.cd th.num{text-align:right;font-variant-numeric:tabular-nums}
+  @media(max-width:600px){.cd table{font-size:14px}.cd-row{grid-template-columns:3.5em minmax(0,1fr) 4em}}
+---
+{%- assign status = site.data.chesterfield.status -%}
+{%- assign permits = site.data.chesterfield.permits -%}
+{%- assign plans = site.data.chesterfield.plans -%}
+{%- assign acs = site.data.chesterfield.acs.rows -%}
+{%- assign this_year = permits.years | last -%}
+{%- assign last_year = permits.years[-2] -%}
+{%- assign plan_year = plans.years | last -%}
+{%- assign recent_months = permits.months | reverse -%}
+<article class="cd">
+<p class="cd-kicker">Humaine Studio · Chesterfield County, Virginia · data checked {{ status.checked | date: "%B %-d, %Y" }}</p>
+<h1>Chesterfield homes: permits, plan approvals and household size</h1>
+
+<p class="cd-lead"><strong>Through {{ status.latest_permit_month_name }}, Chesterfield permitted {{ this_year.total }} new homes this year, against {{ last_year.total }} in all of {{ last_year.year }}. The county approved {{ plan_year.total }} home plans in {{ plan_year.year }}.</strong></p>
+
+<p>This page updates itself every Monday from public Census and county data. It answers three plain questions. How many homes are builders allowed to start? How many home plans does the county approve? And how many people live in each home, now that families are smaller?</p>
+
+<ul class="cd-figs">
+<li><b>{{ this_year.total }}</b>homes permitted in {{ this_year.year }} so far ({{ this_year.months }} months)</li>
+<li><b>{{ this_year.five_plus }}</b>of them in buildings of five or more homes</li>
+<li><b>{{ plan_year.total }}</b>home plans approved by the county in {{ plan_year.year }}</li>
+{%- for r in acs -%}{%- if r.geography == "Chesterfield County" -%}{%- assign acs_last = r -%}{%- endif -%}{%- endfor %}
+<li><b>{{ acs_last.pph }}</b>people per home in {{ acs_last.year }}, down from 2.78 in 2010</li>
+</ul>
+
+<h2>What changed lately</h2>
+<p>Each Monday the page adds a line when a number moves. Survey numbers count as a change only when they move by more than their margin of error.</p>
+<ul class="cd-log">
+{%- for e in site.data.chesterfield.changes.entries limit: 8 %}
+<li><time datetime="{{ e.date }}">{{ e.date | date: "%B %-d, %Y" }}</time>{% for l in e.lines %}{{ l }} {% endfor %}</li>
+{%- endfor %}
+</ul>
+
+<h2>Homes permitted each year</h2>
+<p>A building permit lets a builder start work. It does not mean anyone lives there yet; most homes finish months later. Apartment permits come in big lumps, so one large building can swing a year.</p>
+<ul class="cd-legend" aria-hidden="true">
+<li><span class="cd-sw cd-a"></span>Single-family homes</li>
+<li><span class="cd-sw cd-b"></span>Two to four homes per building</li>
+<li><span class="cd-sw cd-c"></span>Five or more homes per building</li>
+</ul>
+{%- assign pmax = 0 -%}{%- for y in permits.years -%}{%- if y.total > pmax -%}{%- assign pmax = y.total -%}{%- endif -%}{%- endfor %}
+<div class="cd-bars" role="img" aria-label="Bar chart of homes permitted each year since {{ permits.years[0].year }}. The table below lists the same numbers.">
+{%- for y in permits.years %}
+<div class="cd-row"><span>{{ y.year }}{% if y.months < 12 %}*{% endif %}</span><span class="cd-track"><span class="cd-a" style="width:{{ y.single_family | times: 100.0 | divided_by: pmax }}%"></span><span class="cd-b" style="width:{{ y.two_to_four | times: 100.0 | divided_by: pmax }}%"></span><span class="cd-c" style="width:{{ y.five_plus | times: 100.0 | divided_by: pmax }}%"></span></span><span class="n">{{ y.total }}</span></div>
+{%- endfor %}
+</div>
+<p class="cd-note">* Part of the year so far.</p>
+
+<table>
+<caption class="cd-note">Homes permitted, last 12 months reported</caption>
+<thead><tr><th scope="col">Month</th><th scope="col" class="num">Single-family</th><th scope="col" class="num">2 to 4 per building</th><th scope="col" class="num">5 or more per building</th><th scope="col" class="num">Total</th></tr></thead>
+<tbody>
+{%- for m in recent_months limit: 12 %}
+<tr><td>{{ m.month | append: "-01" | date: "%b %Y" }}</td><td class="num">{{ m.single_family }}</td><td class="num">{{ m.two_to_four }}</td><td class="num">{{ m.five_plus }}</td><td class="num">{{ m.total }}</td></tr>
+{%- endfor %}
+</tbody>
+</table>
+
+<h2>Home plans the county approved</h2>
+<p>Before a builder can pull permits, county staff must approve the plans. A preliminary plat lays out the lots. A construction plan covers the roads, pipes and grading. A site plan does the same job for apartments and mixed-use buildings. These bars count plans, and one plan can hold ten lots or three hundred apartments.</p>
+<ul class="cd-legend" aria-hidden="true">
+<li><span class="cd-sw cd-a"></span>Preliminary plats</li>
+<li><span class="cd-sw cd-b"></span>Construction plans</li>
+<li><span class="cd-sw cd-c"></span>Apartment and mixed-use site plans</li>
+</ul>
+{%- assign qmax = 0 -%}{%- for y in plans.years -%}{%- if y.total > qmax -%}{%- assign qmax = y.total -%}{%- endif -%}{%- endfor %}
+<div class="cd-bars" role="img" aria-label="Bar chart of home plans the county approved each year since {{ plans.years[0].year }}.">
+{%- for y in plans.years %}
+<div class="cd-row"><span>{{ y.year }}</span><span class="cd-track"><span class="cd-a" style="width:{{ y["Preliminary plat"] | times: 100.0 | divided_by: qmax }}%"></span><span class="cd-b" style="width:{{ y["Construction plan"] | times: 100.0 | divided_by: qmax }}%"></span><span class="cd-c" style="width:{{ y["Site plan"] | times: 100.0 | divided_by: qmax }}%"></span></span><span class="n">{{ y.total }}</span></div>
+{%- endfor %}
+</div>
+
+<table>
+<caption class="cd-note">Most recent home plans approved</caption>
+<thead><tr><th scope="col">Approved</th><th scope="col">Project</th><th scope="col">Plan</th><th scope="col">Homes</th><th scope="col">Case</th></tr></thead>
+<tbody>
+{%- for c in plans.cases limit: 12 %}
+<tr><td>{{ c.approved | date: "%b %-d, %Y" }}</td><td>{{ c.name }}</td><td>{{ c.stage }}</td><td>{{ c.kind }}</td><td>{{ c.case }}</td></tr>
+{%- endfor %}
+</tbody>
+</table>
+
+<h2>How many people live in each home</h2>
+<p>Families are smaller than they were. Fewer people per home means the county needs more homes just to house the same number of people. The Census survey behind these numbers has a margin of error, shown after the ±. The survey skipped its usual release in 2020.</p>
+<table>
+<caption class="cd-note">Chesterfield County households, Census American Community Survey (1-year)</caption>
+<thead><tr><th scope="col">Year</th><th scope="col" class="num">Households</th><th scope="col" class="num">People per home</th><th scope="col" class="num">Virginia, people per home</th><th scope="col" class="num">Adults 18 to 34 living with parents</th></tr></thead>
+<tbody>
+{%- assign acs_rev = acs | reverse -%}
+{%- for r in acs_rev %}{%- if r.geography == "Chesterfield County" -%}
+{%- assign va = nil -%}{%- for v in acs -%}{%- if v.geography == "Virginia" and v.year == r.year -%}{%- assign va = v -%}{%- endif -%}{%- endfor %}
+<tr><td>{{ r.year }}</td><td class="num">{{ r.households | round }} ±{{ r.households_moe | round }}</td><td class="num">{{ r.pph }} ±{{ r.pph_moe }}</td><td class="num">{% if va %}{{ va.pph }}{% endif %}</td><td class="num">{% if r.young_adults_at_home %}{{ r.young_adults_at_home | times: 100 | round }}% ±{{ r.young_adults_at_home_moe | times: 100 | round }}{% endif %}</td></tr>
+{%- endif -%}{%- endfor %}
+</tbody>
+</table>
+
+<h2>Where the numbers come from</h2>
+<ul>
+<li><strong>Building permits:</strong> Census Bureau, <a href="https://www.census.gov/construction/bps/">Building Permits Survey</a>, monthly county files. Released about seven weeks after each month ends. The Census revises recent months, so the page re-reads the last two years every week.</li>
+<li><strong>Plan approvals:</strong> Chesterfield County GIS, <a href="https://services3.arcgis.com/TsynfzBSE6sXfoLq/arcgis/rest/services/Planning_ProdA/FeatureServer">Planning map service</a>, subdivision and site plan cases marked approved, counted by final approval date. Single-family and townhouse subdivisions; apartment, condo and mixed-use site plans.</li>
+<li><strong>Households:</strong> Census Bureau, <a href="https://www.census.gov/programs-surveys/acs/data/summary-file.html">American Community Survey summary files</a>, tables B11001, B25010 and B09021. New each September.</li>
+<li><strong>How it updates:</strong> a scheduled job in this site's <a href="https://github.com/miqcie/Humaine-studio">public code</a> runs each Monday, checks the numbers for obvious errors, and rebuilds the page only when they pass.</li>
+</ul>
+<p class="cd-stamp">Permits through {{ status.latest_permit_month_name }}. Latest plan approval {{ status.latest_plan_approved | date: "%B %-d, %Y" }}. Survey data through {{ status.latest_acs_year }}. Checked {{ status.checked | date: "%B %-d, %Y" }}.</p>
+</article>

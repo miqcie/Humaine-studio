@@ -1,0 +1,4381 @@
+{
+ "cases": [
+  {
+   "case": "24PR1046",
+   "name": "Bellwood Condo Phase 1",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2026-11-23"
+  },
+  {
+   "case": "23CP0008",
+   "name": "Cottage Mill Section 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2026-10-05"
+  },
+  {
+   "case": "21PR0332",
+   "name": "Colbrook Apartments - Phase 1",
+   "stage": "Site plan",
+   "kind": "Mixed use",
+   "approved": "2026-09-17"
+  },
+  {
+   "case": "25PR1245",
+   "name": "Rockwood Square Phase 2",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2026-09-15"
+  },
+  {
+   "case": "25CP1264",
+   "name": "Rockwood Square Section 2",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2026-09-15"
+  },
+  {
+   "case": "25CP1059",
+   "name": "Watermark East",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2026-09-09"
+  },
+  {
+   "case": "26SP0020",
+   "name": "Enon Nfru",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2026-08-12"
+  },
+  {
+   "case": "22PP0006",
+   "name": "Lattice Hall",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2026-08-12"
+  },
+  {
+   "case": "24CP1116",
+   "name": "The Aire At Westchester Section 2",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2026-07-31"
+  },
+  {
+   "case": "26PP2001",
+   "name": "Kingsley Village",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2026-07-21"
+  },
+  {
+   "case": "25PR1328",
+   "name": "Village Church",
+   "stage": "Site plan",
+   "kind": "Mixed use",
+   "approved": "2026-07-14"
+  },
+  {
+   "case": "21CP0089",
+   "name": "Traditions Of America, Sec. 3",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2026-06-22"
+  },
+  {
+   "case": "22PR0074",
+   "name": "Vida On The Lake",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2026-06-15"
+  },
+  {
+   "case": "21CP0082",
+   "name": "Midlothian West Townhomes",
+   "stage": "Preliminary plat",
+   "kind": "Townhouse",
+   "approved": "2026-06-05"
+  },
+  {
+   "case": "26PR2012",
+   "name": "Shady Hill",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2026-05-29"
+  },
+  {
+   "case": "23CP0018",
+   "name": "Osborne Retreat",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2026-05-29"
+  },
+  {
+   "case": "25PP1209",
+   "name": "Duval Road East",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2026-05-12"
+  },
+  {
+   "case": "24CP1225",
+   "name": "The Townes At Mount Hermon Section 2",
+   "stage": "Preliminary plat",
+   "kind": "Townhouse",
+   "approved": "2026-05-12"
+  },
+  {
+   "case": "25PP1099",
+   "name": "Wellsford Preliminary Plat",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2026-05-08"
+  },
+  {
+   "case": "25CP1259",
+   "name": "Edencrest",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2026-05-05"
+  },
+  {
+   "case": "25CP1181",
+   "name": "Charter Colony West - Section 3",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2026-05-04"
+  },
+  {
+   "case": "24CP1152",
+   "name": "Rountrey Section 10",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2026-04-20"
+  },
+  {
+   "case": "25CP1006",
+   "name": "Rockwood Grove Section 1",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2026-04-15"
+  },
+  {
+   "case": "25CP1148",
+   "name": "Hampton Towns Section 1",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2026-04-10"
+  },
+  {
+   "case": "24PR1184",
+   "name": "Harper'S Mill Parkway East",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2026-04-03"
+  },
+  {
+   "case": "24CP1217",
+   "name": "Charter Colony West - Section 2",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2026-03-26"
+  },
+  {
+   "case": "23CP0012",
+   "name": "Lawson Mill Subdivision",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2026-03-24"
+  },
+  {
+   "case": "25CP1109",
+   "name": "Dogwood Creek Section 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2026-02-27"
+  },
+  {
+   "case": "25CP1131",
+   "name": "Coalboro Estates Section 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2026-02-26"
+  },
+  {
+   "case": "25CP1135",
+   "name": "Enon Corner - Section 2",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2026-02-24"
+  },
+  {
+   "case": "25CP1134",
+   "name": "Enon Corner - Section 1",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2026-02-24"
+  },
+  {
+   "case": "24CP1318",
+   "name": "The Retreat At Lattice Hall Section 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2026-02-17"
+  },
+  {
+   "case": "23CP0003",
+   "name": "The Edge At Westchester Section 2",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2026-02-15"
+  },
+  {
+   "case": "25CP1001",
+   "name": "Swift Creek Station - Section 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2026-02-12"
+  },
+  {
+   "case": "23PR0077",
+   "name": "Cosby Terrace",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2026-02-12"
+  },
+  {
+   "case": "24CP1309",
+   "name": "Cottage Glen Section 1 Construction Plans",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2026-02-10"
+  },
+  {
+   "case": "24CP1120",
+   "name": "Branch Crossing Subdivision Section 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2026-02-06"
+  },
+  {
+   "case": "23CP0028",
+   "name": "The Parke At Cold Creek Section 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2026-02-05"
+  },
+  {
+   "case": "25PR1082",
+   "name": "Glade View Trace",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2026-01-06"
+  },
+  {
+   "case": "24PR1191",
+   "name": "Midlothian Depot",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2026-01-06"
+  },
+  {
+   "case": "25PP1002",
+   "name": "Enon Coener",
+   "stage": "Preliminary plat",
+   "kind": "Townhouse",
+   "approved": "2026-01-02"
+  },
+  {
+   "case": "25CP1022",
+   "name": "Watermark Sec M",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2025-12-18"
+  },
+  {
+   "case": "21CP0086",
+   "name": "Pine Valley At Magnolia Green, Sec. 4",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2025-11-26"
+  },
+  {
+   "case": "25PR1076",
+   "name": "Village At Bon Air",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2025-11-25"
+  },
+  {
+   "case": "24CP1351",
+   "name": "Farnham Woods",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2025-11-25"
+  },
+  {
+   "case": "24CP1254",
+   "name": "Woolridge Landing Section 5",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2025-11-21"
+  },
+  {
+   "case": "25CP1105",
+   "name": "Tuckmar Section D",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2025-11-19"
+  },
+  {
+   "case": "23CP0026",
+   "name": "Chesdin Shores Section 6",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2025-11-18"
+  },
+  {
+   "case": "23CP0020",
+   "name": "Oasis Townhomes Sect 2",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2025-11-11"
+  },
+  {
+   "case": "25PP1129",
+   "name": "Thackers View",
+   "stage": "Preliminary plat",
+   "kind": "Townhouse",
+   "approved": "2025-11-07"
+  },
+  {
+   "case": "15CP0063",
+   "name": "Rountrey, Sec 5",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2025-11-04"
+  },
+  {
+   "case": "23PR0073",
+   "name": "The Villas At Swift Creek Phase 2",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2025-10-31"
+  },
+  {
+   "case": "25CP1067",
+   "name": "Broadmoor West",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2025-10-28"
+  },
+  {
+   "case": "24PR1015",
+   "name": "River City Sportsplex - The Park & Front Fields",
+   "stage": "Site plan",
+   "kind": "Mixed use",
+   "approved": "2025-10-22"
+  },
+  {
+   "case": "22CP0019",
+   "name": "Chesdin Shores Section 5",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2025-10-21"
+  },
+  {
+   "case": "24VP0004",
+   "name": "Lewis At 10329 Reedy Branch Rd",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2025-10-15"
+  },
+  {
+   "case": "20TS0227",
+   "name": "Midlothian West",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2025-10-09"
+  },
+  {
+   "case": "23CP0007",
+   "name": "The Parke At Cold Creek Section 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2025-10-07"
+  },
+  {
+   "case": "25CP1054",
+   "name": "Wrexham Townes - Section 2",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2025-09-23"
+  },
+  {
+   "case": "25CP1045",
+   "name": "Oasis Townhomes - Section 3",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2025-09-18"
+  },
+  {
+   "case": "22CP0030",
+   "name": "Qualla Trace Subdivision",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2025-09-04"
+  },
+  {
+   "case": "23CP0011",
+   "name": "Harpers Mill Southeast - Sec. 9",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2025-08-27"
+  },
+  {
+   "case": "23CP0027",
+   "name": "Magnolia Crossing At Centralia Section 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2025-08-21"
+  },
+  {
+   "case": "25PP1005",
+   "name": "Rockwood Grove",
+   "stage": "Preliminary plat",
+   "kind": "Townhouse",
+   "approved": "2025-08-12"
+  },
+  {
+   "case": "22PR0008",
+   "name": "Lingerfelt Apartments",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2025-07-15"
+  },
+  {
+   "case": "22CP0037",
+   "name": "Tuckmar Farm - Section B",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2025-06-16"
+  },
+  {
+   "case": "24CP1216",
+   "name": "The Hamlet At Falling Creek - Section 2A",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2025-06-13"
+  },
+  {
+   "case": "24CP1127",
+   "name": "The Courtyards At Manchester - Section 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2025-06-06"
+  },
+  {
+   "case": "21PR0266",
+   "name": "Coalfield Station Condos Phase 2",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2025-06-06"
+  },
+  {
+   "case": "23PR0024",
+   "name": "Rockwood Square Section 1",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2025-05-30"
+  },
+  {
+   "case": "23CP0010",
+   "name": "Rockwood Square Section 1",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2025-05-30"
+  },
+  {
+   "case": "24PR1142",
+   "name": "Courthouse Landing Condos",
+   "stage": "Site plan",
+   "kind": "Condos",
+   "approved": "2025-05-20"
+  },
+  {
+   "case": "24CP1140",
+   "name": "Courthouse Landing Townhomes",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2025-05-20"
+  },
+  {
+   "case": "24PP1210",
+   "name": "Dogwood Creek",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2025-05-02"
+  },
+  {
+   "case": "23CP0016",
+   "name": "Harpers Mill Southeast Section 10",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2025-04-23"
+  },
+  {
+   "case": "23CP0005",
+   "name": "Archers Row - Swift Creek Vistas Llc",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2025-04-21"
+  },
+  {
+   "case": "24CP1312",
+   "name": "Boschen Woods Section 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2025-04-09"
+  },
+  {
+   "case": "24CP1027",
+   "name": "Tuckmar - Section C",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2025-04-09"
+  },
+  {
+   "case": "24CP1204",
+   "name": "Enon Station - Section 3",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2025-04-01"
+  },
+  {
+   "case": "22PR0005",
+   "name": "Colbrook Apartments - Phase 2",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2025-03-26"
+  },
+  {
+   "case": "23CP0023",
+   "name": "Westfield Road Townhomes",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2025-03-18"
+  },
+  {
+   "case": "23PR0026",
+   "name": "Cloverleigh Condominiums",
+   "stage": "Site plan",
+   "kind": "Mixed use",
+   "approved": "2025-02-21"
+  },
+  {
+   "case": "23PR0049",
+   "name": "Otterdale At Westerleigh Improvements",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2025-01-30"
+  },
+  {
+   "case": "23PP0007",
+   "name": "Green Acres Subdivision Preliminary Plat",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2025-01-21"
+  },
+  {
+   "case": "23PP0005",
+   "name": "Swift Creek Station",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2025-01-13"
+  },
+  {
+   "case": "23CP0024",
+   "name": "Elm Crest Section 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2025-01-10"
+  },
+  {
+   "case": "23PP0004",
+   "name": "The Lake Townhomes At Waterford",
+   "stage": "Preliminary plat",
+   "kind": "Townhouse",
+   "approved": "2024-12-18"
+  },
+  {
+   "case": "24PR1207",
+   "name": "Renovations - Lowe'S Soccer Complex",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2024-12-05"
+  },
+  {
+   "case": "23CP0022",
+   "name": "The Townes At Mount Hermon Section 1",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2024-12-04"
+  },
+  {
+   "case": "24PP1022",
+   "name": "Cottage Glen Townhomes & Cottages",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2024-11-15"
+  },
+  {
+   "case": "23CP0004",
+   "name": "Charter Colony West Section 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2024-10-23"
+  },
+  {
+   "case": "23PR0052",
+   "name": "Iglesia De Cristo Miel",
+   "stage": "Site plan",
+   "kind": "Mixed use",
+   "approved": "2024-10-22"
+  },
+  {
+   "case": "24PR1090",
+   "name": "Cosby High School Access Improvements",
+   "stage": "Site plan",
+   "kind": "Mixed use",
+   "approved": "2024-10-21"
+  },
+  {
+   "case": "24CP1061",
+   "name": "Westerleigh Section 12",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2024-09-18"
+  },
+  {
+   "case": "22PR0001",
+   "name": "The Villas At Swift Creek, Sec. 1",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2024-08-27"
+  },
+  {
+   "case": "23PR0080",
+   "name": "The Villas At Swift Creek Ph 1A",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2024-08-13"
+  },
+  {
+   "case": "23PR0056",
+   "name": "Parke At Cold Creek Recreational Center",
+   "stage": "Site plan",
+   "kind": "Mixed use",
+   "approved": "2024-08-08"
+  },
+  {
+   "case": "21TS0159",
+   "name": "Preston Woods",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2024-07-23"
+  },
+  {
+   "case": "24PP1040",
+   "name": "The Hamlet At Falling Creek",
+   "stage": "Preliminary plat",
+   "kind": "Townhouse",
+   "approved": "2024-07-19"
+  },
+  {
+   "case": "21CP0036",
+   "name": "Stoneybrook (Formerly Stoney Creek)",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2024-07-17"
+  },
+  {
+   "case": "22PR0059",
+   "name": "Redfern At Midlothian",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2024-06-26"
+  },
+  {
+   "case": "22CP0032",
+   "name": "Wrexham Townes",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2024-06-25"
+  },
+  {
+   "case": "22CP0038",
+   "name": "Hammock Creek At Magnolia Green - Section 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2024-06-17"
+  },
+  {
+   "case": "23PP0010",
+   "name": "Courthouse Landing Townhomes",
+   "stage": "Preliminary plat",
+   "kind": "Townhouse",
+   "approved": "2024-05-31"
+  },
+  {
+   "case": "22PR0016",
+   "name": "Spring Rock Green Infrastructure Plan - Phase 1",
+   "stage": "Site plan",
+   "kind": "Mixed use",
+   "approved": "2024-05-31"
+  },
+  {
+   "case": "24EP1054",
+   "name": "Oakland Parcel - Subdivision Ordiance Exception",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2024-05-07"
+  },
+  {
+   "case": "23PP0002",
+   "name": "Branch Crossing Subdivision",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2024-05-06"
+  },
+  {
+   "case": "23CP0017",
+   "name": "Shadow Creek At Magnolia Green",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2024-04-17"
+  },
+  {
+   "case": "21CP0078",
+   "name": "Barrington At Magnolia Green",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2024-03-27"
+  },
+  {
+   "case": "21CP0009",
+   "name": "Harpers Mill Southeast, Sec. 7",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2024-03-27"
+  },
+  {
+   "case": "23CP0013",
+   "name": "Summer Lake West At Mt Hermon",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2024-03-20"
+  },
+  {
+   "case": "22CP0031",
+   "name": "The Reserve At Summerford",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2024-03-19"
+  },
+  {
+   "case": "23PP0003",
+   "name": "Newmarket South",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2024-03-12"
+  },
+  {
+   "case": "22CP0020",
+   "name": "Magnolia Crossing At Centralia Section 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2024-03-06"
+  },
+  {
+   "case": "22PR0031",
+   "name": "Ironbridge Apartments",
+   "stage": "Site plan",
+   "kind": "Mixed use",
+   "approved": "2024-03-01"
+  },
+  {
+   "case": "23CP0001",
+   "name": "Harpers Mill Townhomes",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2024-02-27"
+  },
+  {
+   "case": "21PP0216",
+   "name": "Wrexham Towns Section 1",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2024-02-27"
+  },
+  {
+   "case": "23CP0015",
+   "name": "Sycamore Place Section 2",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2024-02-15"
+  },
+  {
+   "case": "22PR0041",
+   "name": "Hamlet At Falling Creek",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2024-02-15"
+  },
+  {
+   "case": "23PR0040",
+   "name": "Sycamore Place Section 2- Tract B Condos",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2024-02-13"
+  },
+  {
+   "case": "21CP0033",
+   "name": "Wynwood At Foxcreek Sec 15",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2024-01-09"
+  },
+  {
+   "case": "22PR0096",
+   "name": "Coalfield Station Phase 3",
+   "stage": "Site plan",
+   "kind": "Mixed use",
+   "approved": "2023-12-27"
+  },
+  {
+   "case": "22CP0040",
+   "name": "Meridian At Magnolia Green Section Ii",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2023-12-21"
+  },
+  {
+   "case": "22PR0077",
+   "name": "Moores Lake Apartments Phase Iii",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2023-12-14"
+  },
+  {
+   "case": "23EP0006",
+   "name": "Jones Property - Exceptions To Sub Req",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2023-12-06"
+  },
+  {
+   "case": "22PR0004",
+   "name": "Stonebridge Hotel And Conference Center",
+   "stage": "Site plan",
+   "kind": "Mixed use",
+   "approved": "2023-11-27"
+  },
+  {
+   "case": "22PR0040",
+   "name": "Hamlet At Watkins Center",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2023-11-17"
+  },
+  {
+   "case": "23EP0005",
+   "name": "6304 Moseley",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2023-11-16"
+  },
+  {
+   "case": "21PA0112",
+   "name": "Sowers Beach Rd Subdivision",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2023-10-27"
+  },
+  {
+   "case": "23CP0002",
+   "name": "Oasis Townhomes - Section 1",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2023-10-24"
+  },
+  {
+   "case": "22CP0023",
+   "name": "Kingsland Park Sec 1 Phase 2, Resub Of Lot 55",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2023-10-19"
+  },
+  {
+   "case": "22CP0039",
+   "name": "Chesdin Harbor Section 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2023-09-29"
+  },
+  {
+   "case": "23CP0006",
+   "name": "Harpers Mill Southeast Sec. 7A",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2023-09-28"
+  },
+  {
+   "case": "22PR0021",
+   "name": "Hancock Village Phase 3",
+   "stage": "Site plan",
+   "kind": "Condos",
+   "approved": "2023-09-13"
+  },
+  {
+   "case": "21CP0075",
+   "name": "Darlington Heights",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2023-09-13"
+  },
+  {
+   "case": "21PR0242",
+   "name": "Bellwood Crossing",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2023-09-06"
+  },
+  {
+   "case": "22CP0024",
+   "name": "Boschen Woods",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2023-08-24"
+  },
+  {
+   "case": "22CP0041",
+   "name": "Hampton Ridge Townhomes",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2023-08-15"
+  },
+  {
+   "case": "22PR0057",
+   "name": "Old Hundred Trace Apartments",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2023-08-11"
+  },
+  {
+   "case": "21PR0167",
+   "name": "Twin Rivers Apartments",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2023-08-07"
+  },
+  {
+   "case": "22CP0036",
+   "name": "Harpers Mill Southeast Section 5B",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2023-08-01"
+  },
+  {
+   "case": "22PR0043",
+   "name": "Moores Lake Two Over Two Condominiums",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2023-07-28"
+  },
+  {
+   "case": "22CP0035",
+   "name": "Buckrudy Point Subdivision",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2023-07-26"
+  },
+  {
+   "case": "21PR0304",
+   "name": "Centerpointe Multifamily",
+   "stage": "Site plan",
+   "kind": "Mixed use",
+   "approved": "2023-07-25"
+  },
+  {
+   "case": "22CP0015",
+   "name": "Austin Woods Section 3",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2023-07-12"
+  },
+  {
+   "case": "23PP0001",
+   "name": "Cloverleigh",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2023-06-28"
+  },
+  {
+   "case": "22PR0028",
+   "name": "Spring Rock Green Phase I - Parcel 5",
+   "stage": "Site plan",
+   "kind": "Mixed use",
+   "approved": "2023-06-27"
+  },
+  {
+   "case": "22CP0014",
+   "name": "Stonewall Trace, Sec. B",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2023-06-23"
+  },
+  {
+   "case": "21PR0306",
+   "name": "Wescott Condos - Phase 2",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2023-06-12"
+  },
+  {
+   "case": "22CP0034",
+   "name": "Bethany Creek Park, Sec. 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2023-06-02"
+  },
+  {
+   "case": "22CP0013",
+   "name": "Woolridge Landing Section 4",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2023-06-01"
+  },
+  {
+   "case": "22PR0019",
+   "name": "Ashlake Project",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2023-05-23"
+  },
+  {
+   "case": "21CP0034",
+   "name": "Wynwood At Foxcreek Sec 17",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2023-05-23"
+  },
+  {
+   "case": "08TS0122",
+   "name": "Wynwood @ Foxcreek Phase 2",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2023-05-18"
+  },
+  {
+   "case": "22CP0021",
+   "name": "Sycamore Place Section 1",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2023-05-15"
+  },
+  {
+   "case": "18PR0240",
+   "name": "The Lake, Ph I - Wake Lake & Funk Zone",
+   "stage": "Site plan",
+   "kind": "Mixed use",
+   "approved": "2023-04-14"
+  },
+  {
+   "case": "22PP0001",
+   "name": "The Aire At Westchester - Phase 1",
+   "stage": "Preliminary plat",
+   "kind": "Townhouse",
+   "approved": "2023-04-13"
+  },
+  {
+   "case": "22PP0011",
+   "name": "Cottage Mill",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2023-03-22"
+  },
+  {
+   "case": "22PR0011",
+   "name": "Auburn Hills 2",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2023-03-21"
+  },
+  {
+   "case": "21CP0091",
+   "name": "Kings Park",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2023-03-09"
+  },
+  {
+   "case": "21CP0064",
+   "name": "Watermark Town Center 7",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2023-02-24"
+  },
+  {
+   "case": "21PR0291",
+   "name": "Coalfield Reserve",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2023-02-06"
+  },
+  {
+   "case": "21CP0090",
+   "name": "Cross Creek Old Hundred Mill Section E",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2023-02-02"
+  },
+  {
+   "case": "22PP0003",
+   "name": "Oasis Townhomes",
+   "stage": "Preliminary plat",
+   "kind": "Townhouse",
+   "approved": "2023-02-01"
+  },
+  {
+   "case": "22PP0012",
+   "name": "Rockwood Square",
+   "stage": "Preliminary plat",
+   "kind": "Townhouse",
+   "approved": "2023-01-25"
+  },
+  {
+   "case": "22PP0010",
+   "name": "The Parke At Cold Creek",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2023-01-20"
+  },
+  {
+   "case": "22PP0002",
+   "name": "Osborne Retreat",
+   "stage": "Preliminary plat",
+   "kind": "Townhouse",
+   "approved": "2023-01-13"
+  },
+  {
+   "case": "21CP0081",
+   "name": "Womack Road Subdivision",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2023-01-05"
+  },
+  {
+   "case": "21CP0088",
+   "name": "Eagle Bend At Magnolia Green",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2023-01-03"
+  },
+  {
+   "case": "22CP0011",
+   "name": "Palisades Cove At Magnolia Green - Section 3",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2022-12-20"
+  },
+  {
+   "case": "21PR0160",
+   "name": "Lambert Crossing Phase I",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2022-12-13"
+  },
+  {
+   "case": "21CP0073",
+   "name": "Legacy Park At Magnolia Green, Sec. 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2022-10-31"
+  },
+  {
+   "case": "21PR0177",
+   "name": "288 Lofts",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2022-10-11"
+  },
+  {
+   "case": "21PP0223",
+   "name": "Archer'S Row",
+   "stage": "Preliminary plat",
+   "kind": "Townhouse",
+   "approved": "2022-10-06"
+  },
+  {
+   "case": "21CP0018",
+   "name": "Jessup Meadows Section I",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2022-09-27"
+  },
+  {
+   "case": "21TS0180",
+   "name": "Hammock Creek At Mag Green Ph2",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2022-09-20"
+  },
+  {
+   "case": "21CP0080",
+   "name": "Wyntrebrooke Drive",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2022-09-09"
+  },
+  {
+   "case": "22PP0004",
+   "name": "Shadow Creek At Magnolia Green",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2022-09-06"
+  },
+  {
+   "case": "21PR0260",
+   "name": "Gateway Apartment Homes",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2022-09-02"
+  },
+  {
+   "case": "22CP0002",
+   "name": "Woolridge Landing Section 3",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2022-08-31"
+  },
+  {
+   "case": "22CP0003",
+   "name": "Summer Lake, Sec. 12",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2022-08-24"
+  },
+  {
+   "case": "22CP0001",
+   "name": "Enon Station, Sec. 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2022-08-04"
+  },
+  {
+   "case": "21CP0079",
+   "name": "Silverleaf I-1",
+   "stage": "Preliminary plat",
+   "kind": "Townhouse",
+   "approved": "2022-08-01"
+  },
+  {
+   "case": "21CP0084",
+   "name": "Lake Margaret Section 3",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2022-07-21"
+  },
+  {
+   "case": "20CP0060",
+   "name": "Traditions Of America, Sec. 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2022-07-12"
+  },
+  {
+   "case": "21PA0179",
+   "name": "Moore Family Subdivision",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2022-07-07"
+  },
+  {
+   "case": "21PP0219",
+   "name": "Magnolia Crossing At Centralia",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2022-06-28"
+  },
+  {
+   "case": "19PR0206",
+   "name": "Promenade At Winterfield",
+   "stage": "Site plan",
+   "kind": "Mixed use",
+   "approved": "2022-06-27"
+  },
+  {
+   "case": "21CP0030",
+   "name": "Woolridge Landing Sec. 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2022-06-22"
+  },
+  {
+   "case": "21PR0300",
+   "name": "Horner Apartments",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2022-06-17"
+  },
+  {
+   "case": "21PP0222",
+   "name": "Sycamore Place",
+   "stage": "Preliminary plat",
+   "kind": "Townhouse",
+   "approved": "2022-06-14"
+  },
+  {
+   "case": "21CP0092",
+   "name": "Lake Margaret, Sec. 7",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2022-06-03"
+  },
+  {
+   "case": "15CP0091",
+   "name": "Davis Pond, Sec A",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2022-06-02"
+  },
+  {
+   "case": "21PR0303",
+   "name": "Aura Stonebridge Multifamily",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2022-05-25"
+  },
+  {
+   "case": "21CP0071",
+   "name": "Cosby Village Townhouses - Section 2",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2022-05-18"
+  },
+  {
+   "case": "20CP0102",
+   "name": "Harper'S Mill Southeast, Sec.5",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2022-05-09"
+  },
+  {
+   "case": "19PR0149",
+   "name": "Commonwealth Centre Apartments",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2022-05-02"
+  },
+  {
+   "case": "21PR0297",
+   "name": "The Reserve At Rivington Ii",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2022-04-21"
+  },
+  {
+   "case": "21CP0043",
+   "name": "Wescott Sec. 3",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2022-04-14"
+  },
+  {
+   "case": "21CP0031",
+   "name": "Watermark, Sec. I (15)",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2022-04-04"
+  },
+  {
+   "case": "21CP0069",
+   "name": "Watermark Sec. J",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2022-03-31"
+  },
+  {
+   "case": "21CP0087",
+   "name": "The Edge At Westchester",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2022-03-24"
+  },
+  {
+   "case": "21CP0074",
+   "name": "Ettrick Landing",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2022-03-11"
+  },
+  {
+   "case": "21PR0194",
+   "name": "Watermark Gardens",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2022-03-08"
+  },
+  {
+   "case": "21CP0072",
+   "name": "Bethany Creek Park, Sec. 1",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2022-03-08"
+  },
+  {
+   "case": "20CP0108",
+   "name": "Palisades Cove At Magnolia Green - Section 2",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2022-03-07"
+  },
+  {
+   "case": "20CP0081",
+   "name": "Woolridge Landing, Sec. 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2022-02-25"
+  },
+  {
+   "case": "21CP0076",
+   "name": "Copper Grove, Sec. 3",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2022-02-24"
+  },
+  {
+   "case": "21PP0213",
+   "name": "The Edge At Westchester",
+   "stage": "Preliminary plat",
+   "kind": "Townhouse",
+   "approved": "2022-02-14"
+  },
+  {
+   "case": "21CP0061",
+   "name": "Reedy Springs, Sec. D",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2022-02-14"
+  },
+  {
+   "case": "21CP0016",
+   "name": "Collington East Sec 3",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2022-02-14"
+  },
+  {
+   "case": "21CP0016",
+   "name": "",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2022-02-14"
+  },
+  {
+   "case": "20CP0024",
+   "name": "Collington East Sec 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2022-02-14"
+  },
+  {
+   "case": "06TS0348",
+   "name": "Copper Grove",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2022-02-14"
+  },
+  {
+   "case": "21CP0017",
+   "name": "Rountrey Section 9",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2022-02-11"
+  },
+  {
+   "case": "20CP0098",
+   "name": "Sundial Farms, Sec. 6",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2022-02-11"
+  },
+  {
+   "case": "21CP0085",
+   "name": "Collington East Section 4",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2022-02-10"
+  },
+  {
+   "case": "21CP0070",
+   "name": "Randolph Pond",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2022-02-10"
+  },
+  {
+   "case": "21CP0068",
+   "name": "Kingsland Park, Sec. 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2022-02-07"
+  },
+  {
+   "case": "21CP0045",
+   "name": "Watermark Townhomes, Sec. 5",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2022-02-03"
+  },
+  {
+   "case": "20CP0040",
+   "name": "Pine Valley At Mag Green Sec 3",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2022-01-25"
+  },
+  {
+   "case": "20CP0065",
+   "name": "Enon Station, Sec. 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2022-01-12"
+  },
+  {
+   "case": "21CP0022",
+   "name": "Hammock Creek At Magnolia Green",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2022-01-03"
+  },
+  {
+   "case": "21CP0029",
+   "name": "Chesdin Landing Section 9",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-12-30"
+  },
+  {
+   "case": "21CP0060",
+   "name": "Meridian At Magnolia Green, Sec.1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-12-10"
+  },
+  {
+   "case": "20TS0148",
+   "name": "Bethany Creek Park",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2021-12-01"
+  },
+  {
+   "case": "21PP0215",
+   "name": "Bailey Ridge Estates",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2021-11-18"
+  },
+  {
+   "case": "21PR0182",
+   "name": "Winchester Forest-Phase 1",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2021-11-17"
+  },
+  {
+   "case": "21CP0059",
+   "name": "Iron Mill, Sec. 4",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2021-11-09"
+  },
+  {
+   "case": "21CP0032",
+   "name": "Traditions Of America, Sec. 2",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2021-11-08"
+  },
+  {
+   "case": "21CP0038",
+   "name": "Twin Rivers, Sec. 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-11-02"
+  },
+  {
+   "case": "21PR0195",
+   "name": "Winchester Forest-Phase 2",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2021-10-30"
+  },
+  {
+   "case": "21CP0048",
+   "name": "Lake Margaret, Sec. 6",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-10-29"
+  },
+  {
+   "case": "21CP0067",
+   "name": "Peacefield",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-10-26"
+  },
+  {
+   "case": "21PR0327",
+   "name": "Hampton Park Townhomes",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2021-10-22"
+  },
+  {
+   "case": "21CP0013",
+   "name": "Newmarket Sec 8",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-10-18"
+  },
+  {
+   "case": "21PR0148",
+   "name": "Westchester-Rebkee",
+   "stage": "Site plan",
+   "kind": "Mixed use",
+   "approved": "2021-10-08"
+  },
+  {
+   "case": "17TS0136",
+   "name": "Harper'S Mill Townhomes",
+   "stage": "Preliminary plat",
+   "kind": "Townhouse",
+   "approved": "2021-10-08"
+  },
+  {
+   "case": "21TS0200",
+   "name": "Legacy Park At Mag Green Sec 2",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2021-09-30"
+  },
+  {
+   "case": "17CP0043",
+   "name": "Lake Margaret Sec 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-09-28"
+  },
+  {
+   "case": "21TW0178",
+   "name": "Orcutt Family Exception",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2021-09-15"
+  },
+  {
+   "case": "20CP0025",
+   "name": "Harpers Mill Southwest, Sec. 6",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-09-03"
+  },
+  {
+   "case": "20CP0070",
+   "name": "Copper Grove, Sec. 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-09-02"
+  },
+  {
+   "case": "21TS0196",
+   "name": "Womack Road Subdivision",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2021-09-01"
+  },
+  {
+   "case": "16CP0053",
+   "name": "Cypress Glen, Sec 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-08-30"
+  },
+  {
+   "case": "20CP0074",
+   "name": "Watermark, Sec. E",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-08-10"
+  },
+  {
+   "case": "17CP0108",
+   "name": "Harper'S Mill Northwest, Sec 5",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-08-10"
+  },
+  {
+   "case": "21CP0008",
+   "name": "Lake Margaret, Sec. 5",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-08-05"
+  },
+  {
+   "case": "18TS0241",
+   "name": "Pennwood Estates",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2021-08-03"
+  },
+  {
+   "case": "20CP0092",
+   "name": "Palisades Cove At Magnolia Green - Section 1",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2021-07-19"
+  },
+  {
+   "case": "13CP0060",
+   "name": "Westerleigh Sec. 9",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-07-15"
+  },
+  {
+   "case": "21CP0049",
+   "name": "Summer Lake, Sec. 11",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-07-07"
+  },
+  {
+   "case": "21PR0120",
+   "name": "Boulders Lake 2 Apartments",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2021-06-30"
+  },
+  {
+   "case": "22CP0004",
+   "name": "Millers Run",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-06-28"
+  },
+  {
+   "case": "19CP0100",
+   "name": "Rivers Trace, Sec. L",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-06-20"
+  },
+  {
+   "case": "19CP0142",
+   "name": "Genito Square, Sec. 1",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2021-06-18"
+  },
+  {
+   "case": "21CP0015",
+   "name": "Reedy Springs Section C",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-06-01"
+  },
+  {
+   "case": "20CP0080",
+   "name": "Elkhardt Heights",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-05-26"
+  },
+  {
+   "case": "21PR0121",
+   "name": "Hancock Village Phase 2",
+   "stage": "Site plan",
+   "kind": "Condos",
+   "approved": "2021-05-14"
+  },
+  {
+   "case": "19CP0112",
+   "name": "The Villas At Iron Mill, Sec. 3",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-05-07"
+  },
+  {
+   "case": "21PP0209",
+   "name": "Newmarket",
+   "stage": "Preliminary plat",
+   "kind": "Townhouse",
+   "approved": "2021-05-06"
+  },
+  {
+   "case": "20CP0082",
+   "name": "Glen Abbey At Magnolia Green, Sec. 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-05-06"
+  },
+  {
+   "case": "19PR0115",
+   "name": "Watkins Centre Apartments",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2021-05-05"
+  },
+  {
+   "case": "15CP0082",
+   "name": "Bettle Court Townhouses",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2021-04-16"
+  },
+  {
+   "case": "19CP0005",
+   "name": "Harper'S Mill Southeast, Sec 4",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-03-12"
+  },
+  {
+   "case": "17CP0012",
+   "name": "Harpers Mill Southeast Sec 3",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-03-12"
+  },
+  {
+   "case": "21CP0024",
+   "name": "Southern Century Llc",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-03-04"
+  },
+  {
+   "case": "20CP0061",
+   "name": "Harpers Mill Northeast, Sec. 10",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-03-03"
+  },
+  {
+   "case": "20CP0075",
+   "name": "Watermark Sec. G",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-02-14"
+  },
+  {
+   "case": "20CP0042",
+   "name": "Wescott Section 2",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2021-02-14"
+  },
+  {
+   "case": "01TS0261",
+   "name": "Hampton Park Tract 4",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2021-02-14"
+  },
+  {
+   "case": "01TS0161",
+   "name": "Hampton Park Tract 3",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2021-02-14"
+  },
+  {
+   "case": "00TS0109",
+   "name": "Hampton Park Sec. 8,9,10,11",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2021-02-14"
+  },
+  {
+   "case": "21CP0012",
+   "name": "The Townes At Ironbridge Amend",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2021-02-09"
+  },
+  {
+   "case": "19CP0064",
+   "name": "Dakins Drive Subdivision",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-02-09"
+  },
+  {
+   "case": "21CP0011",
+   "name": "New Market Sec. 7",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-02-05"
+  },
+  {
+   "case": "18CP0104",
+   "name": "Copper Grove, Sec 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-02-02"
+  },
+  {
+   "case": "20PR0222",
+   "name": "The Station At Chester Village",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2021-02-01"
+  },
+  {
+   "case": "19CP0047",
+   "name": "Harper'S Mill Northwest, Sec. 6",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-01-28"
+  },
+  {
+   "case": "20TS0250",
+   "name": "Meridian At Magnolia Green",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2021-01-26"
+  },
+  {
+   "case": "19CP0109",
+   "name": "The Villas At Iron Mill, Sec. 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-01-26"
+  },
+  {
+   "case": "21PR0170",
+   "name": "Summerfield Apartments Architecture",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2021-01-19"
+  },
+  {
+   "case": "20CP0026",
+   "name": "Harpers Mills Southeast, Sec. 6",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-01-13"
+  },
+  {
+   "case": "19CP0075",
+   "name": "Roberts Forest",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2021-01-12"
+  },
+  {
+   "case": "20PR0106",
+   "name": "Austin Woods Apartments",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2020-11-06"
+  },
+  {
+   "case": "16CP0111",
+   "name": "Watermark Townhomes, Sec 3",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2020-09-24"
+  },
+  {
+   "case": "20CP0066",
+   "name": "Silverleaf, Sec. J",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2020-09-16"
+  },
+  {
+   "case": "16CP0045",
+   "name": "Poplar Village",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2020-09-15"
+  },
+  {
+   "case": "20PR0251",
+   "name": "Coalfield Station Condos, Ph. 1",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2020-08-25"
+  },
+  {
+   "case": "19CP0120",
+   "name": "Kingsland Park, Sec. 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2020-08-21"
+  },
+  {
+   "case": "11CP0006",
+   "name": "Westchester Townhouses, Sec 4",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2020-08-21"
+  },
+  {
+   "case": "20CP0068",
+   "name": "Glen Abbey At Magnolia Green",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2020-08-14"
+  },
+  {
+   "case": "19CP0059",
+   "name": "Jessup Meadows, Sec. G",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2020-07-31"
+  },
+  {
+   "case": "20PR0105",
+   "name": "Centerpointe 1C Multi-Family",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2020-05-21"
+  },
+  {
+   "case": "19PR0101",
+   "name": "Hancock Village Residential. Sec 1",
+   "stage": "Site plan",
+   "kind": "Condos",
+   "approved": "2020-05-21"
+  },
+  {
+   "case": "19CP0090",
+   "name": "Silverleaf, Sec. G",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2020-05-19"
+  },
+  {
+   "case": "20CP0027",
+   "name": "Rountrey Sec 8",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2020-05-05"
+  },
+  {
+   "case": "19CP0122",
+   "name": "Sheehan Crossing Bridge",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2020-04-10"
+  },
+  {
+   "case": "19PR0124",
+   "name": "Cosby Village Apartments",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2020-03-26"
+  },
+  {
+   "case": "20TS0113",
+   "name": "Palisades Cove At Magnolia Green",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2020-02-12"
+  },
+  {
+   "case": "19TS0137",
+   "name": "Austin Woods",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2020-02-05"
+  },
+  {
+   "case": "19PR0219",
+   "name": "The Grove At Lucks Lane",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2020-01-24"
+  },
+  {
+   "case": "19CP0138",
+   "name": "Chesdin Landing, Sec. 11",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2020-01-24"
+  },
+  {
+   "case": "19CP0130",
+   "name": "Rolling Ridge, Sec. 3",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2020-01-22"
+  },
+  {
+   "case": "19CP0129",
+   "name": "Rolling Ridge, Sec. 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2020-01-22"
+  },
+  {
+   "case": "19CP0007",
+   "name": "Bailey Park Townhomes",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2020-01-16"
+  },
+  {
+   "case": "18CP0070",
+   "name": "Winston Park",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2020-01-14"
+  },
+  {
+   "case": "08TS0145",
+   "name": "Enon Station",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2019-12-12"
+  },
+  {
+   "case": "19TS0236",
+   "name": "Whispering Pines At Magnolia Green",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2019-12-11"
+  },
+  {
+   "case": "19TS0226",
+   "name": "Traditions Of America",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2019-12-06"
+  },
+  {
+   "case": "19CP0133",
+   "name": "The Townes At Notting Place, Sec. 3",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2019-12-05"
+  },
+  {
+   "case": "19CP0128",
+   "name": "Rolling Ridge, Sec. 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-11-19"
+  },
+  {
+   "case": "06TS0377",
+   "name": "Adkins Village",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2019-11-13"
+  },
+  {
+   "case": "19CP0095",
+   "name": "Pennwood Estates",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-11-04"
+  },
+  {
+   "case": "16CP0014",
+   "name": "Weatherbury, Sec 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-10-31"
+  },
+  {
+   "case": "19CP0093",
+   "name": "Harpers Mill Southwest, Sec. 5",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-10-18"
+  },
+  {
+   "case": "19CP0052",
+   "name": "Stone Wall Trace",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-09-27"
+  },
+  {
+   "case": "19CP0088",
+   "name": "Sunset Hills Towns, Sec. 1",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2019-09-20"
+  },
+  {
+   "case": "20PR0126",
+   "name": "Wescott Townhomes & Condos",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2019-09-18"
+  },
+  {
+   "case": "20PR0121",
+   "name": "Austin Woods Entrance",
+   "stage": "Site plan",
+   "kind": "Mixed use",
+   "approved": "2019-09-17"
+  },
+  {
+   "case": "19PR0170",
+   "name": "Wescott Condos, Sec. 1",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2019-09-04"
+  },
+  {
+   "case": "19CP0057",
+   "name": "Wescott, Sec. 1",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2019-08-29"
+  },
+  {
+   "case": "20PR0133",
+   "name": "Senior Living-Greenwich Walk At Fox Creek Ph 5",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2019-08-22"
+  },
+  {
+   "case": "19TS0167",
+   "name": "Pine Valley At Magnolia Green, Ph 2",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2019-08-22"
+  },
+  {
+   "case": "19CP0099",
+   "name": "Salisbury Townhomes",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2019-08-22"
+  },
+  {
+   "case": "19CP0054",
+   "name": "Hampton Pointe At Magnolia Green, Sec. 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-08-14"
+  },
+  {
+   "case": "19CP0010",
+   "name": "Meadowville Landing, Sec 9",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-08-09"
+  },
+  {
+   "case": "19CP0134",
+   "name": "Bayhill Pointe, Sec. 24",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-08-01"
+  },
+  {
+   "case": "19CP0040",
+   "name": "Harrowgate Meadows, Sec. 4",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-07-25"
+  },
+  {
+   "case": "19CP0009",
+   "name": "Meadowville Landing, Sec 8",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-07-03"
+  },
+  {
+   "case": "19CP0029",
+   "name": "Collington East, Sec. 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-06-25"
+  },
+  {
+   "case": "19CP0151",
+   "name": "Little Creek",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2019-06-21"
+  },
+  {
+   "case": "19CP0092",
+   "name": "Silverleaf, Sec. H2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-06-21"
+  },
+  {
+   "case": "19CP0080",
+   "name": "Tarrington Phase Iii, Sec. 21",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-06-11"
+  },
+  {
+   "case": "18CP0080",
+   "name": "Meadowville Landing, Sec 7",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-05-30"
+  },
+  {
+   "case": "18TS0250",
+   "name": "Genito Square",
+   "stage": "Preliminary plat",
+   "kind": "Townhouse",
+   "approved": "2019-05-28"
+  },
+  {
+   "case": "80TS4175",
+   "name": "Chesdin Landing, Sec. Ii; Dummy Tentative",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2019-05-23"
+  },
+  {
+   "case": "19CP0110",
+   "name": "Whittington Forest Sec 3",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-05-23"
+  },
+  {
+   "case": "18PR0137",
+   "name": "The Cove At Magnolia  Lakes, Ph Ii",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2019-05-22"
+  },
+  {
+   "case": "19CP0096",
+   "name": "Timbercreek, Sec. 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-05-17"
+  },
+  {
+   "case": "19CP0058",
+   "name": "Jordan Crossing",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2019-05-17"
+  },
+  {
+   "case": "15CP0115",
+   "name": "Rountrey, Sec 6",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-05-17"
+  },
+  {
+   "case": "18CP0042",
+   "name": "Cambria Cove, Sec 6",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-05-06"
+  },
+  {
+   "case": "17PR0255",
+   "name": "Greenwich Walk At Fox Creek, Ph 4",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2019-05-03"
+  },
+  {
+   "case": "19CP0026",
+   "name": "Cosby Estates At Trnr Frm Sec 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-04-29"
+  },
+  {
+   "case": "18CP0105",
+   "name": "Newmarket, Sec 9",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-04-25"
+  },
+  {
+   "case": "19PR0130",
+   "name": "Senior Living-Market Square Iv Senior Apts",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2019-04-24"
+  },
+  {
+   "case": "19PR0135",
+   "name": "Boulders Lake Apartments",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2019-04-17"
+  },
+  {
+   "case": "17CP0011",
+   "name": "Harpers Mill Southeast Sec 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-04-16"
+  },
+  {
+   "case": "04TS0383",
+   "name": "Rountrey, Phase 3",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2019-04-14"
+  },
+  {
+   "case": "19CP0072",
+   "name": "Bayhill Pointe, Sec. 23",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-04-11"
+  },
+  {
+   "case": "17CP0129",
+   "name": "Rountrey, Sec 7",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-04-10"
+  },
+  {
+   "case": "18PR0242",
+   "name": "Reserve At Rivington",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2019-03-27"
+  },
+  {
+   "case": "06TS0126",
+   "name": "Newmarket (Formerly Wilkes Bend)",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2019-03-21"
+  },
+  {
+   "case": "18CP0019",
+   "name": "Iron Mill Sec 3",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2019-03-20"
+  },
+  {
+   "case": "18CP0025",
+   "name": "The Landings At Meadowville, Sec 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-03-15"
+  },
+  {
+   "case": "80TS4174",
+   "name": "Salisbury Townhomes",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2019-03-14"
+  },
+  {
+   "case": "19CP0003",
+   "name": "Twin Rivers Sec 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-03-12"
+  },
+  {
+   "case": "18CP0047",
+   "name": "Harper'S Mill Southwest, Sec 4",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-03-12"
+  },
+  {
+   "case": "19CP0053",
+   "name": "Reedy Springs, Sec. B",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-02-15"
+  },
+  {
+   "case": "15TS0199",
+   "name": "Tarrington, Ph Iv",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2019-02-12"
+  },
+  {
+   "case": "05TS0369",
+   "name": "Collington East",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2019-02-05"
+  },
+  {
+   "case": "19CP0048",
+   "name": "Whittington Forest Sec 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-02-01"
+  },
+  {
+   "case": "19CP0006",
+   "name": "Harper'S Mill South Phase, Sec 7",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-01-31"
+  },
+  {
+   "case": "18CP0090",
+   "name": "Banyan Cove At Magnolia Green",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-01-24"
+  },
+  {
+   "case": "19TS0134",
+   "name": "Sunset Hills",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2019-01-17"
+  },
+  {
+   "case": "18TS0236",
+   "name": "Cosby Village Townhomes",
+   "stage": "Preliminary plat",
+   "kind": "Townhouse",
+   "approved": "2019-01-14"
+  },
+  {
+   "case": "17CP0130",
+   "name": "Silverleaf Sec H1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-01-08"
+  },
+  {
+   "case": "19CP0056",
+   "name": "Founders Bridge Sec 5",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2019-01-07"
+  },
+  {
+   "case": "18CP0076",
+   "name": "Rivers Trace, Sec M",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2018-12-20"
+  },
+  {
+   "case": "18CP0050",
+   "name": "Jessup Meadows, Sec F",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2018-12-19"
+  },
+  {
+   "case": "18CP0089",
+   "name": "Legacy Park At Magnolia Green",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2018-12-06"
+  },
+  {
+   "case": "16PR0250",
+   "name": "Greenwich Walk At Fox Creek Ph 3",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2018-11-28"
+  },
+  {
+   "case": "80TS4171",
+   "name": "Dakins Drive Subdivision",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2018-11-21"
+  },
+  {
+   "case": "19TS0138",
+   "name": "Jessup Meadows, Phase 2",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2018-11-20"
+  },
+  {
+   "case": "17CP0086",
+   "name": "Newmarket, Sec 3",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2018-11-19"
+  },
+  {
+   "case": "18CP0111",
+   "name": "Cambria Cove, Sec 7",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2018-11-08"
+  },
+  {
+   "case": "18CP0021",
+   "name": "The Landings At Meadowville, Sec 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2018-11-07"
+  },
+  {
+   "case": "80TS4170",
+   "name": "Stone Wall Trace (Dummy Tentative)",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2018-11-06"
+  },
+  {
+   "case": "18CP0083",
+   "name": "Hopkins Forest",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2018-11-06"
+  },
+  {
+   "case": "18CP0063",
+   "name": "Centerpointe Townes, Ph 1",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2018-11-06"
+  },
+  {
+   "case": "18CP0002",
+   "name": "Valhalla At Magnolia Green, Sec 1",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2018-11-06"
+  },
+  {
+   "case": "18PR0122",
+   "name": "The Cove At Magnolia Lakes",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2018-10-29"
+  },
+  {
+   "case": "19PR0125",
+   "name": "Cosby Vill Apartments Mod",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2018-10-16"
+  },
+  {
+   "case": "17PR0182",
+   "name": "Oxygen At Centerpointe, Ph Ii",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2018-10-16"
+  },
+  {
+   "case": "19TS0104",
+   "name": "Jordan Crossing",
+   "stage": "Preliminary plat",
+   "kind": "Townhouse",
+   "approved": "2018-10-12"
+  },
+  {
+   "case": "18CP0116",
+   "name": "Bexley Meadows",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2018-10-08"
+  },
+  {
+   "case": "18TS0212",
+   "name": "Wescott",
+   "stage": "Preliminary plat",
+   "kind": "Townhouse",
+   "approved": "2018-09-27"
+  },
+  {
+   "case": "19TW0119",
+   "name": "Collington East, Sec 1 Exception",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2018-09-21"
+  },
+  {
+   "case": "18CP0093",
+   "name": "Harper'S Mill South Phase, Sec 6",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2018-09-14"
+  },
+  {
+   "case": "15CP0103",
+   "name": "Westerleigh, Sec 10",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2018-09-13"
+  },
+  {
+   "case": "18CP0057",
+   "name": "Forest Hills At Magnolia Green, Sec 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2018-09-10"
+  },
+  {
+   "case": "18PR0113",
+   "name": "Senior Living-The Villas At Providence",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2018-08-22"
+  },
+  {
+   "case": "15PR0233",
+   "name": "Greenwich Walk At Fox Creek, Ph 2",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2018-08-17"
+  },
+  {
+   "case": "15PR0190",
+   "name": "Greenwich Walk At Fox Creek, Ph1",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2018-08-17"
+  },
+  {
+   "case": "18TS0152",
+   "name": "Twin Rivers",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2018-08-09"
+  },
+  {
+   "case": "18CP0067",
+   "name": "Harper'S Mill South Phase, Sec 5",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2018-08-09"
+  },
+  {
+   "case": "18CP0043",
+   "name": "Whittington Forest",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2018-08-09"
+  },
+  {
+   "case": "19TS0132",
+   "name": "Harrowgate Meadows",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2018-08-02"
+  },
+  {
+   "case": "18PR0171",
+   "name": "Magnolia Green  Apartments",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2018-07-27"
+  },
+  {
+   "case": "17CP0047",
+   "name": "Amberleigh, Sec 4",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2018-07-19"
+  },
+  {
+   "case": "18CP0056",
+   "name": "Tarrington, Sec 20",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2018-07-18"
+  },
+  {
+   "case": "18TS0221",
+   "name": "Rosemont, Sec F",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2018-07-17"
+  },
+  {
+   "case": "18CP0082",
+   "name": "River'S Bend Townhomes, Sec 1",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2018-07-17"
+  },
+  {
+   "case": "18CP0073",
+   "name": "Hartford Hill Townes, Sec 2",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2018-07-11"
+  },
+  {
+   "case": "18CP0096",
+   "name": "Ramblewood Estates",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2018-07-03"
+  },
+  {
+   "case": "18TS0177",
+   "name": "Ramblewood Estates",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2018-06-30"
+  },
+  {
+   "case": "18CP0117",
+   "name": "Silver Mews Sec. C",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2018-06-22"
+  },
+  {
+   "case": "18CP0069",
+   "name": "Mason Orchard",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2018-06-08"
+  },
+  {
+   "case": "17CP0071",
+   "name": "Tarrington, Sec. 18",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2018-06-01"
+  },
+  {
+   "case": "18CP0066",
+   "name": "Townes At Notting Place, Sec 2",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2018-05-31"
+  },
+  {
+   "case": "17CP0123",
+   "name": "Season'S Creek",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2018-05-21"
+  },
+  {
+   "case": "18PR0128",
+   "name": "The Glen & Colonial Ridge",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2018-05-16"
+  },
+  {
+   "case": "17CP0090",
+   "name": "Greenbriar Woods, Sec 4",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2018-05-16"
+  },
+  {
+   "case": "15CP0042",
+   "name": "Wynwood Section 8",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2018-05-10"
+  },
+  {
+   "case": "18PR0162",
+   "name": "Westchester Apartments",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2018-05-02"
+  },
+  {
+   "case": "18CP0048",
+   "name": "Hampton Pointe At Magnolia Green, Sec 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2018-03-30"
+  },
+  {
+   "case": "06PR0268",
+   "name": "Westwood Village @ Charter Colony",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2018-03-16"
+  },
+  {
+   "case": "18CP0052",
+   "name": "Hartford Hill Townes, Sec 1",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2018-03-15"
+  },
+  {
+   "case": "18TS0139",
+   "name": "Magnolia Green, Ph 3B",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2018-03-13"
+  },
+  {
+   "case": "17CP0070",
+   "name": "Harper'S Mill South Phase, Sec 4",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2018-03-08"
+  },
+  {
+   "case": "17TS0236",
+   "name": "Corner Rock, Ph Iii",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2018-03-05"
+  },
+  {
+   "case": "16CP0118",
+   "name": "Newmarket, Sec 4",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2018-02-22"
+  },
+  {
+   "case": "17CP0095",
+   "name": "Carriage Pines, Sec 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2018-02-18"
+  },
+  {
+   "case": "18CP0049",
+   "name": "The Cottages At Bon Air, Sec 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2018-02-06"
+  },
+  {
+   "case": "18CP0041",
+   "name": "Twilight Landing Section 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2018-01-26"
+  },
+  {
+   "case": "04TS0314",
+   "name": "Rountrey, Ph Ii & Iv - Adjusted",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2018-01-18"
+  },
+  {
+   "case": "17CP0107",
+   "name": "Harper'S Mill Northeast, Sec 9",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2018-01-11"
+  },
+  {
+   "case": "18CP0014",
+   "name": "Valhalla At Magnolia Green, Sec. 2",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2018-01-04"
+  },
+  {
+   "case": "18CP0005",
+   "name": "Summer Lake, Sec 10",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2018-01-02"
+  },
+  {
+   "case": "18CP0036",
+   "name": "Summer Lake, Sec 8",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-12-29"
+  },
+  {
+   "case": "15CP0117",
+   "name": "Hallsley, Sec 24",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-12-28"
+  },
+  {
+   "case": "17CP0062",
+   "name": "Hallsley 25",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-12-21"
+  },
+  {
+   "case": "17TS0238",
+   "name": "Centerpointe Townhomes",
+   "stage": "Preliminary plat",
+   "kind": "Townhouse",
+   "approved": "2017-11-27"
+  },
+  {
+   "case": "17CP0106",
+   "name": "Harpers Mill Ne Sec 8",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-11-16"
+  },
+  {
+   "case": "06TS0277",
+   "name": "Summer Lake",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2017-11-07"
+  },
+  {
+   "case": "17TS0234",
+   "name": "Magnolia Green, Ph 3A",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2017-11-02"
+  },
+  {
+   "case": "17PR0258",
+   "name": "Senior Living-Villas At Ashford Hill",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2017-10-31"
+  },
+  {
+   "case": "18CP0015",
+   "name": "Roxshire, Sec. 17",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-10-18"
+  },
+  {
+   "case": "03TS0127",
+   "name": "Hallsley",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2017-10-18"
+  },
+  {
+   "case": "18CP0009",
+   "name": "Cobblestone Creek",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-10-02"
+  },
+  {
+   "case": "17TS0232",
+   "name": "The Landings At Meadowville",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2017-09-26"
+  },
+  {
+   "case": "17CP0110",
+   "name": "Collington Sec 18",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-09-26"
+  },
+  {
+   "case": "02TS0270",
+   "name": "Rivers Trace Technical Correction",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2017-09-25"
+  },
+  {
+   "case": "17CP0094",
+   "name": "The Townes At Notting Place, Sec. 1",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2017-09-21"
+  },
+  {
+   "case": "17PR0217",
+   "name": "Greenwich Walk Pond & Dam Redesign",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2017-09-20"
+  },
+  {
+   "case": "17CP0105",
+   "name": "Willow Creek Sec 5",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-09-18"
+  },
+  {
+   "case": "17CP0082",
+   "name": "Cambria Sec 5",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-08-11"
+  },
+  {
+   "case": "17CP0003",
+   "name": "Harpers Mill Ne #6",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-08-11"
+  },
+  {
+   "case": "16CP0107",
+   "name": "Harper'S Mill Ne Section 5",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-08-11"
+  },
+  {
+   "case": "16CP0094",
+   "name": "St. Ives, Sec 3",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-08-11"
+  },
+  {
+   "case": "16CP0078",
+   "name": "Cypress Glen, Sec 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-08-11"
+  },
+  {
+   "case": "17CP0112",
+   "name": "Aston Oaks At Magnolia Green, Sec 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-08-03"
+  },
+  {
+   "case": "17CP0059",
+   "name": "Lake Margaret, Sec 4",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-07-31"
+  },
+  {
+   "case": "17CP0060",
+   "name": "Harpers Mill South Phase, Sec 3",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-07-27"
+  },
+  {
+   "case": "17CP0087",
+   "name": "Aston Oaks At Magnolia Green, Sec 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-07-20"
+  },
+  {
+   "case": "16PR0206",
+   "name": "Moore'S Lake Apartments",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2017-07-20"
+  },
+  {
+   "case": "16CP0077",
+   "name": "Bexley East, Sec 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-07-06"
+  },
+  {
+   "case": "08PR0423",
+   "name": "Midlothian Towne Center Apts.",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2017-07-05"
+  },
+  {
+   "case": "17TS0243",
+   "name": "Season'S Creek Major Change",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2017-06-20"
+  },
+  {
+   "case": "17TS0188",
+   "name": "Valhalla At Magnolia Green",
+   "stage": "Preliminary plat",
+   "kind": "Townhouse",
+   "approved": "2017-06-20"
+  },
+  {
+   "case": "17CP0064",
+   "name": "Tarrington Section 19",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-06-19"
+  },
+  {
+   "case": "16CP0031",
+   "name": "Oakdale, Sec 3",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-06-19"
+  },
+  {
+   "case": "17CP0099",
+   "name": "Hallsley, Sec 26",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-05-25"
+  },
+  {
+   "case": "17CP0015",
+   "name": "Big Oak, Sec 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-05-25"
+  },
+  {
+   "case": "16CP0040",
+   "name": "The Landing At Swift Creek, Sec 4",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-05-18"
+  },
+  {
+   "case": "17CP0061",
+   "name": "Pine Valley At Magnolia Green, Sec. 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-05-11"
+  },
+  {
+   "case": "16CP0088",
+   "name": "Broadmoor North",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-05-11"
+  },
+  {
+   "case": "16CP0122",
+   "name": "Glen Kilchurn, Sec 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-05-01"
+  },
+  {
+   "case": "05TS0366",
+   "name": "Greenbriar Woods, Phase  Ll",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2017-04-28"
+  },
+  {
+   "case": "17PR0127",
+   "name": "Greenwich Rec Center",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2017-04-25"
+  },
+  {
+   "case": "17CP0005",
+   "name": "Collington, Sec 16",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-04-17"
+  },
+  {
+   "case": "17CP0078",
+   "name": "Bayhill Pointe, Sec 22",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-04-07"
+  },
+  {
+   "case": "17CP0053",
+   "name": "Meadowville Landing, Sec. 5",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-04-06"
+  },
+  {
+   "case": "17CP0052",
+   "name": "Meadowville Landing, Sec 4",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-04-06"
+  },
+  {
+   "case": "17CP0029",
+   "name": "Cambria Cove, Sec 4",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-04-06"
+  },
+  {
+   "case": "17CP0077",
+   "name": "Davis Pond, Sec C",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-03-29"
+  },
+  {
+   "case": "17CP0076",
+   "name": "Davis Pond, Sec B",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-03-29"
+  },
+  {
+   "case": "16PR0253",
+   "name": "The Villas At Ashlake",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2017-03-14"
+  },
+  {
+   "case": "16CP0061",
+   "name": "Harper'S Mill South Phase, Sec 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-03-14"
+  },
+  {
+   "case": "17CP0031",
+   "name": "Hallsley Sec 22",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-03-09"
+  },
+  {
+   "case": "17CP0083",
+   "name": "Watermark, Sec C",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-02-28"
+  },
+  {
+   "case": "15CP0113",
+   "name": "Westerleigh, Sec 11",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-02-23"
+  },
+  {
+   "case": "05TS0332",
+   "name": "Sundial Farms",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2017-02-16"
+  },
+  {
+   "case": "17CP0006",
+   "name": "Watermark, Sec H",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-02-09"
+  },
+  {
+   "case": "17CP0079",
+   "name": "Watermark, Sec D",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-02-03"
+  },
+  {
+   "case": "13CP0061",
+   "name": "Windermere Sec C",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-02-03"
+  },
+  {
+   "case": "17TS0148",
+   "name": "The Townes At Notting Place",
+   "stage": "Preliminary plat",
+   "kind": "Townhouse",
+   "approved": "2017-01-26"
+  },
+  {
+   "case": "15CP0062",
+   "name": "Hallsley Sec 19",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2017-01-25"
+  },
+  {
+   "case": "16CP0124",
+   "name": "Watermark Townhomes, Sec 4",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2017-01-17"
+  },
+  {
+   "case": "08TS0110",
+   "name": "Windermere, Phase Iii",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2016-12-29"
+  },
+  {
+   "case": "17CP0017",
+   "name": "Wellspring Sec 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-12-22"
+  },
+  {
+   "case": "15CP0032",
+   "name": "Stonebridge Gardens West",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2016-12-15"
+  },
+  {
+   "case": "11CP0005",
+   "name": "The Sanctuary At Roseland",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-12-15"
+  },
+  {
+   "case": "17CP0026",
+   "name": "Newmarket, Sec 5",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-12-07"
+  },
+  {
+   "case": "16CP0076",
+   "name": "Newmarket, Sec 6",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-12-07"
+  },
+  {
+   "case": "14",
+   "name": "Abberly Apartments At Centerpointe",
+   "stage": "Site plan",
+   "kind": "Mixed use",
+   "approved": "2016-12-07"
+  },
+  {
+   "case": "13CP0040",
+   "name": "Newmarket, Sec 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-12-07"
+  },
+  {
+   "case": "17CP0009",
+   "name": "Jessup Meadows Sec E",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-12-06"
+  },
+  {
+   "case": "17CP0066",
+   "name": "Chesdin Landing, Sec 10",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-12-05"
+  },
+  {
+   "case": "16CP0105",
+   "name": "Bon Air Tres",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-12-02"
+  },
+  {
+   "case": "17CP0035",
+   "name": "Wellington Farms, Sec. G",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-11-16"
+  },
+  {
+   "case": "17CP0004",
+   "name": "Harpers Mill Northeast Sec 7",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-11-14"
+  },
+  {
+   "case": "08TS0424",
+   "name": "The Sanctuary At Roseland",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2016-11-03"
+  },
+  {
+   "case": "16CP0100",
+   "name": "The Villas At Dogwood, Sec C",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2016-10-28"
+  },
+  {
+   "case": "17CP0010",
+   "name": "Brown'S Bluff At Colony Pointe Sec 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-10-20"
+  },
+  {
+   "case": "16CP0119",
+   "name": "Brown'S Bluff At Colony Pointe Sec 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-10-20"
+  },
+  {
+   "case": "14TS0106",
+   "name": "Pine Valley At Magnolia Green",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2016-10-19"
+  },
+  {
+   "case": "15CP0014",
+   "name": "Hallsley Sec 12",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-09-23"
+  },
+  {
+   "case": "14CP0056",
+   "name": "Hallsley Sec. 8",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-09-23"
+  },
+  {
+   "case": "16CP0101",
+   "name": "Stafford Park At Magnolia Green, Sec 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-09-22"
+  },
+  {
+   "case": "17TS0108",
+   "name": "Ashley Woods East",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2016-09-20"
+  },
+  {
+   "case": "16TS0195",
+   "name": "The Towns At Swift Creek",
+   "stage": "Preliminary plat",
+   "kind": "Townhouse",
+   "approved": "2016-09-20"
+  },
+  {
+   "case": "16CP0110",
+   "name": "Willow Creek, Sec 4",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-09-19"
+  },
+  {
+   "case": "16CP0025",
+   "name": "Old Gun Trace",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-09-16"
+  },
+  {
+   "case": "16CP0047",
+   "name": "Hallsley Sec 3C",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-09-15"
+  },
+  {
+   "case": "15CP0055",
+   "name": "Hallsley Sec 9",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-09-15"
+  },
+  {
+   "case": "16CP0082",
+   "name": "Bayhill Pointe Section 21",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-09-06"
+  },
+  {
+   "case": "16CP0086",
+   "name": "Hallsley, Sec 23",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-09-01"
+  },
+  {
+   "case": "16CP0023",
+   "name": "Harper'S Mill Southeast Section 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-09-01"
+  },
+  {
+   "case": "15CP0116",
+   "name": "Mt Pisgah Section 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-09-01"
+  },
+  {
+   "case": "15CP0054",
+   "name": "Bellshire",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-08-24"
+  },
+  {
+   "case": "16CP0114",
+   "name": "Silverleaf, Sec D",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2016-08-18"
+  },
+  {
+   "case": "15CP0009",
+   "name": "Watermark Townhomes Sec 2",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2016-08-18"
+  },
+  {
+   "case": "15CP0071",
+   "name": "St. Ives, Sec 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-08-16"
+  },
+  {
+   "case": "16CP0055",
+   "name": "Qualla Farms, Sec 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-08-04"
+  },
+  {
+   "case": "16CP0074",
+   "name": "Wynwood At Foxcreek, Sec. 19",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-08-03"
+  },
+  {
+   "case": "16CP0041",
+   "name": "Michaux Village, Section 2, 3, 4",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2016-08-02"
+  },
+  {
+   "case": "16CP0012",
+   "name": "The Villas At Iron Mill, Sec. 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-07-28"
+  },
+  {
+   "case": "05TS0368",
+   "name": "Brown'S Bluff",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2016-07-22"
+  },
+  {
+   "case": "16CP0021",
+   "name": "Sundial Farms, Sec 5",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-07-21"
+  },
+  {
+   "case": "06TS0211",
+   "name": "Autumn Grove",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2016-07-13"
+  },
+  {
+   "case": "15CP0045",
+   "name": "Meadowville Landing At River'S Bend, Sec 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-07-12"
+  },
+  {
+   "case": "15CP0081",
+   "name": "Wynwood At Foxcreek, Sec 13",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-07-11"
+  },
+  {
+   "case": "16CP0037",
+   "name": "Wynwood Sec 18A",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-06-30"
+  },
+  {
+   "case": "16CP0079",
+   "name": "The Villas At Dogwood, Sec B",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2016-06-29"
+  },
+  {
+   "case": "16CP0043",
+   "name": "Wynwood At Foxcreek, Sec 10",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2016-06-29"
+  },
+  {
+   "case": "16CP0019",
+   "name": "Harper'S Mill Northwest, Sec 3",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-06-14"
+  },
+  {
+   "case": "16TS0167",
+   "name": "Jessup Meadows Phase Ii - Preliminary Plat/Overall",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2016-06-08"
+  },
+  {
+   "case": "16CP0093",
+   "name": "Braden Townes, Sec 4",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-06-08"
+  },
+  {
+   "case": "16CP0092",
+   "name": "Braden Townes, Sec 3",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-06-08"
+  },
+  {
+   "case": "16CP0091",
+   "name": "Braden Townes, Sec 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-06-08"
+  },
+  {
+   "case": "16TS0177",
+   "name": "Centrailia Station Ph Ii",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2016-06-06"
+  },
+  {
+   "case": "16CP0036",
+   "name": "Pamilla At Magnolia Green",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-06-03"
+  },
+  {
+   "case": "16CP0051",
+   "name": "Centrailia Station",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-06-02"
+  },
+  {
+   "case": "07TS0342",
+   "name": "Oakdale",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2016-06-02"
+  },
+  {
+   "case": "16CP0018",
+   "name": "Harper'S Mill Southwest, Sec 3",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-05-27"
+  },
+  {
+   "case": "16CP0017",
+   "name": "Harper'S Mill Southwest, Sec 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-05-27"
+  },
+  {
+   "case": "04TS0366",
+   "name": "Harpers Mill, Sw Phase (Technical Correction)",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2016-05-20"
+  },
+  {
+   "case": "11CP0014",
+   "name": "Wynwood, Sec 7",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-05-11"
+  },
+  {
+   "case": "04TS0260",
+   "name": "Chesdin Landing Ph Iii Technical Correction",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2016-05-02"
+  },
+  {
+   "case": "07TS0147",
+   "name": "Lake Margaret",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2016-04-07"
+  },
+  {
+   "case": "16TS0229",
+   "name": "Broadmoor North",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2016-04-05"
+  },
+  {
+   "case": "14CP0044",
+   "name": "Lake Margaret Sec 1 (Adj To Appr Plan)",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-03-14"
+  },
+  {
+   "case": "16TS0225",
+   "name": "Osborne Landing (Dummy Tentative)",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2016-03-11"
+  },
+  {
+   "case": "16CP0003",
+   "name": "Harpers Mill South Phase, Sec 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-03-09"
+  },
+  {
+   "case": "16CP0032",
+   "name": "Wynwood At Foxcreek Sec 1A",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-02-22"
+  },
+  {
+   "case": "16CP0035",
+   "name": "Wynwood At Foxcreek Sec 2",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2016-02-17"
+  },
+  {
+   "case": "16CP0004",
+   "name": "Carlton Ridge At Magnolia Green",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-02-17"
+  },
+  {
+   "case": "16TS0170",
+   "name": "Hallsley, Ph 2",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2016-02-11"
+  },
+  {
+   "case": "16CP0034",
+   "name": "Tarrington, Sec 16",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-02-11"
+  },
+  {
+   "case": "14TS0192",
+   "name": "Millers Run Phase 1",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2016-02-10"
+  },
+  {
+   "case": "16CP0022",
+   "name": "Tarrington, Sec 17",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-02-05"
+  },
+  {
+   "case": "15CP0105",
+   "name": "Tarrington Sec 15",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-01-08"
+  },
+  {
+   "case": "16CP0049",
+   "name": "Tarrington Sec 13",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2016-01-07"
+  },
+  {
+   "case": "15PR0226",
+   "name": "Colony Village Apartments Ph Ii",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2015-12-16"
+  },
+  {
+   "case": "15CP0098",
+   "name": "South Chester Forest",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-12-14"
+  },
+  {
+   "case": "06TS0324",
+   "name": "Meadowville Landing Major Change",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2015-12-07"
+  },
+  {
+   "case": "11CP0013",
+   "name": "Wynwood, Sec 9",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-11-13"
+  },
+  {
+   "case": "15CP0112",
+   "name": "The Cottages At Bon Air",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-11-04"
+  },
+  {
+   "case": "14CP0058",
+   "name": "Tarrington, Sec 14",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-10-26"
+  },
+  {
+   "case": "09TS0234",
+   "name": "Lake Margaret Phase Ii",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2015-10-14"
+  },
+  {
+   "case": "15CP0101",
+   "name": "Cambria Sec 3",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-10-08"
+  },
+  {
+   "case": "15CP0104",
+   "name": "Roxshire, Sec 15",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-10-07"
+  },
+  {
+   "case": "15CP0108",
+   "name": "Carden Park At Magnolia Green",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-10-06"
+  },
+  {
+   "case": "15TS0116",
+   "name": "The Cottage At Bon Air",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2015-10-01"
+  },
+  {
+   "case": "15CP0069",
+   "name": "Foxfield Sec 2 & 4",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-09-24"
+  },
+  {
+   "case": "15CP0070",
+   "name": "St. Ives, Sec 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-09-23"
+  },
+  {
+   "case": "15CP0109",
+   "name": "Hallsley Sec 20",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-09-18"
+  },
+  {
+   "case": "15CP0087",
+   "name": "Hallsley Section 17",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-09-18"
+  },
+  {
+   "case": "15TS0210",
+   "name": "Cypress Glen At Woodland Pond",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2015-09-09"
+  },
+  {
+   "case": "14TS0160",
+   "name": "Magnolia Green Phase 2",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2015-09-04"
+  },
+  {
+   "case": "13CP0020",
+   "name": "Newmarket, Sec 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-07-23"
+  },
+  {
+   "case": "11CP0012",
+   "name": "Wynwood @Foxcreek Sec 5",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-07-13"
+  },
+  {
+   "case": "15CP0077",
+   "name": "Hallsley, Sec 21",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-06-30"
+  },
+  {
+   "case": "15CP0073",
+   "name": "Maclachlan At The Highlands",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-06-22"
+  },
+  {
+   "case": "15CP0075",
+   "name": "Iron Mill Sec 5",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2015-06-19"
+  },
+  {
+   "case": "15CP0074",
+   "name": "Iron Mill Sec 2",
+   "stage": "Construction plan",
+   "kind": "Townhouse",
+   "approved": "2015-06-18"
+  },
+  {
+   "case": "15CP0040",
+   "name": "Glebe Point Estates, Sec 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-06-17"
+  },
+  {
+   "case": "15CP0005",
+   "name": "Hallsley Section 14",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-06-16"
+  },
+  {
+   "case": "15CP0111",
+   "name": "Hallsley, Sec 3A",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-06-15"
+  },
+  {
+   "case": "04TS0346",
+   "name": "Tarrington, Phase Iii",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2015-06-03"
+  },
+  {
+   "case": "15TS0173",
+   "name": "Carden Park At Magnolia Green",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2015-05-26"
+  },
+  {
+   "case": "15CP0036",
+   "name": "Wynwood, Section 11",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-05-22"
+  },
+  {
+   "case": "16TS0198",
+   "name": "South Chester Forest",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2015-05-20"
+  },
+  {
+   "case": "15CP0012",
+   "name": "Harpers Mill Ne, Sec 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-05-14"
+  },
+  {
+   "case": "15CP0061",
+   "name": "Corner Rock, Sec 3",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-05-08"
+  },
+  {
+   "case": "06TS0161",
+   "name": "Harper'S Mill, South Phase",
+   "stage": "Preliminary plat",
+   "kind": "Single-family",
+   "approved": "2015-05-05"
+  },
+  {
+   "case": "15CP0086",
+   "name": "Harper'S Mill Southwest, Sec 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-04-23"
+  },
+  {
+   "case": "14CP0090",
+   "name": "Glebe Pointe, Estates. Sec 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-04-23"
+  },
+  {
+   "case": "15PR0142",
+   "name": "Ironbridge Corner Apartments",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2015-04-22"
+  },
+  {
+   "case": "15CP0072",
+   "name": "Rivers Trace, Sec 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-04-22"
+  },
+  {
+   "case": "14CP0089",
+   "name": "Stafford Park, Sec 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-04-16"
+  },
+  {
+   "case": "15CP0076",
+   "name": "Hallsley, Sec 16",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-04-14"
+  },
+  {
+   "case": "14CP0076",
+   "name": "Pine Valley At Magnolia Green, Sec 1",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-04-09"
+  },
+  {
+   "case": "15CP0026",
+   "name": "Harpers Mill Northeast Section 4",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-03-26"
+  },
+  {
+   "case": "15CP0007",
+   "name": "Centerpointe Crossing Sec 3",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-03-18"
+  },
+  {
+   "case": "15CP0025",
+   "name": "Hallsley Section 15",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-03-16"
+  },
+  {
+   "case": "14CP0049",
+   "name": "Lees Forest Sec 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-03-16"
+  },
+  {
+   "case": "15CP0059",
+   "name": "Dunollie At The Highlands",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-03-12"
+  },
+  {
+   "case": "15CP0058",
+   "name": "Hallsley Section 3B",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-02-27"
+  },
+  {
+   "case": "15PR0143",
+   "name": "The Laurels Of Bon Air Exp",
+   "stage": "Site plan",
+   "kind": "Apartments",
+   "approved": "2015-02-25"
+  },
+  {
+   "case": "14CP0064",
+   "name": "Harpers Mill Nw, Sec. 2",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2015-01-07"
+  }
+ ],
+ "years": [
+  {
+   "year": 2015,
+   "Preliminary plat": 9,
+   "Construction plan": 36,
+   "Site plan": 3,
+   "total": 48
+  },
+  {
+   "year": 2016,
+   "Preliminary plat": 17,
+   "Construction plan": 57,
+   "Site plan": 1,
+   "total": 75
+  },
+  {
+   "year": 2017,
+   "Preliminary plat": 11,
+   "Construction plan": 43,
+   "Site plan": 6,
+   "total": 60
+  },
+  {
+   "year": 2018,
+   "Preliminary plat": 13,
+   "Construction plan": 37,
+   "Site plan": 11,
+   "total": 61
+  },
+  {
+   "year": 2019,
+   "Preliminary plat": 15,
+   "Construction plan": 38,
+   "Site plan": 9,
+   "total": 62
+  },
+  {
+   "year": 2020,
+   "Preliminary plat": 2,
+   "Construction plan": 15,
+   "Site plan": 6,
+   "total": 23
+  },
+  {
+   "year": 2021,
+   "Preliminary plat": 12,
+   "Construction plan": 40,
+   "Site plan": 9,
+   "total": 61
+  },
+  {
+   "year": 2022,
+   "Preliminary plat": 12,
+   "Construction plan": 32,
+   "Site plan": 10,
+   "total": 54
+  },
+  {
+   "year": 2023,
+   "Preliminary plat": 11,
+   "Construction plan": 21,
+   "Site plan": 16,
+   "total": 48
+  },
+  {
+   "year": 2024,
+   "Preliminary plat": 8,
+   "Construction plan": 16,
+   "Site plan": 11,
+   "total": 35
+  },
+  {
+   "year": 2025,
+   "Preliminary plat": 8,
+   "Construction plan": 27,
+   "Site plan": 10,
+   "total": 45
+  },
+  {
+   "year": 2026,
+   "Preliminary plat": 7,
+   "Construction plan": 24,
+   "Site plan": 10,
+   "total": 41
+  }
+ ]
+}
