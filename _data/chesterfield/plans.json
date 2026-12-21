@@ -1,6 +1,13 @@
 {
  "cases": [
   {
+   "case": "26CP2059",
+   "name": "Hammock Creek At Magnolia Green - Section 3",
+   "stage": "Construction plan",
+   "kind": "Single-family",
+   "approved": "2026-12-17"
+  },
+  {
    "case": "24PR1046",
    "name": "Bellwood Condo Phase 1",
    "stage": "Site plan",
@@ -4373,9 +4380,9 @@
   {
    "year": 2026,
    "Preliminary plat": 7,
-   "Construction plan": 24,
+   "Construction plan": 25,
    "Site plan": 10,
-   "total": 41
+   "total": 42
   }
  ]
 }
