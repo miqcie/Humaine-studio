@@ -993,6 +993,13 @@
    "two_to_four": 0,
    "five_plus": 32,
    "total": 129
+  },
+  {
+   "month": "2026-11",
+   "single_family": 75,
+   "two_to_four": 0,
+   "five_plus": 20,
+   "total": 95
   }
  ],
  "years": [
@@ -1086,11 +1093,11 @@
   },
   {
    "year": 2026,
-   "single_family": 1112,
+   "single_family": 1187,
    "two_to_four": 0,
-   "five_plus": 1789,
-   "total": 2901,
-   "months": 10
+   "five_plus": 1809,
+   "total": 2996,
+   "months": 11
   }
  ]
 }

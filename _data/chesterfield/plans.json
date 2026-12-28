@@ -120,13 +120,6 @@
    "approved": "2026-05-29"
   },
   {
-   "case": "25PP1209",
-   "name": "Duval Road East",
-   "stage": "Construction plan",
-   "kind": "Single-family",
-   "approved": "2026-05-12"
-  },
-  {
    "case": "24CP1225",
    "name": "The Townes At Mount Hermon Section 2",
    "stage": "Preliminary plat",
@@ -146,13 +139,6 @@
    "stage": "Construction plan",
    "kind": "Single-family",
    "approved": "2026-05-05"
-  },
-  {
-   "case": "25CP1181",
-   "name": "Charter Colony West - Section 3",
-   "stage": "Construction plan",
-   "kind": "Single-family",
-   "approved": "2026-05-04"
   },
   {
    "case": "24CP1152",
@@ -4380,9 +4366,9 @@
   {
    "year": 2026,
    "Preliminary plat": 7,
-   "Construction plan": 25,
+   "Construction plan": 23,
    "Site plan": 10,
-   "total": 42
+   "total": 40
   }
  ]
 }
